@@ -43,7 +43,7 @@ export default function Exercise({ user, onLogout, route }) {
 
           <Card>
             <CardHead title="أخطاء شائعة" />
-            {e.mistakes.map((m, i) => <p key={i} className="small" style={{ color: '#FFB3B3', marginBottom: 6 }}>✕ {m}</p>)}
+            {e.mistakes.map((m, i) => <p key={i} className="small" style={{ color: 'var(--danger-fg)', marginBottom: 6 }}>✕ {m}</p>)}
           </Card>
         </div>
 

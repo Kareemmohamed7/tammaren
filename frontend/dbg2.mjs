@@ -1,0 +1,16 @@
+import puppeteer from 'puppeteer-core';
+const URL = 'file:///downloads/smartgym/frontend/dist/index.html';
+const B = await puppeteer.launch({ executablePath: '/usr/bin/google-chrome', headless: 'new', args: ['--no-sandbox','--allow-file-access-from-files'] });
+const page = await B.newPage();
+const errs = [];
+page.on('pageerror', e => errs.push(e.stack || e.message));
+await page.goto(URL, { waitUntil: 'networkidle2' });
+await new Promise(r=>setTimeout(r,400));
+await page.evaluate(() => localStorage.clear());
+await page.goto(URL, { waitUntil: 'networkidle2' });
+await new Promise(r=>setTimeout(r,700));
+await page.evaluate(() => [...document.querySelectorAll('.chip')].find(x=>x.textContent.includes('مدرب'))?.click());
+await new Promise(r=>setTimeout(r,1500));
+console.log('H1:', await page.evaluate(()=>document.querySelector('h1')?.textContent));
+console.log('ERRS:', errs.join('\n---\n').slice(0,1500));
+await B.close();

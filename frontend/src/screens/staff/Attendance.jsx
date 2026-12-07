@@ -8,7 +8,7 @@ export default function Attendance({ user, onLogout }) {
   const [list, setList] = useState([]);
   const toast = useToast();
   const load = () => api.listAttendance().then(setList).catch(() => {});
-  useEffect(load, []);
+  useEffect(() => { load(); }, []);
   const today = new Date().toISOString().slice(0, 10);
   const todayCount = list.filter((a) => a.date === today).length;
   const heat = list.slice(0, 28);

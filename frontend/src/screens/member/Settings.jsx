@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { useTheme } from '../../ui/theme.js';
 import Shell from '../../ui/shell.jsx';
 import { api, API_MODE } from '../../api/index.js';
 import { Btn, Card, CardHead, Tag, Toast, useToast } from '../../ui/components.jsx';
@@ -6,7 +7,8 @@ import { BRAND, CONFIG } from '../../core/config.js';
 
 export default function Settings({ user, onLogout }) {
   const toast = useToast();
-  const [dark] = useState(true);
+  const [theme, setTheme] = useTheme();
+  const dark = theme === 'dark';
   return (
     <Shell user={user} onLogout={onLogout} title="الإعدادات">
       <div className="split">
@@ -24,7 +26,14 @@ export default function Settings({ user, onLogout }) {
             <CardHead title="التطبيق" />
             <div className="row between"><span className="small">اسم المشروع</span><Tag tone="brand">{BRAND.name} · {BRAND.nameLatin}</Tag></div>
             <div className="row between mt8"><span className="small">طبقة البيانات</span><Tag>{API_MODE === 'http' ? 'API حقيقي' : 'وضع تجريبي (mock)'}</Tag></div>
-            <div className="row between mt8"><span className="small">الوضع الليلي</span><Tag tone="ok">{dark ? 'مفعّل' : 'مقفول'}</Tag></div>
+            <div className="row between mt8">
+              <span className="small">المظهر</span>
+              <span className="row" style={{ gap: 10, alignItems: 'center' }}>
+                <span className="small muted">{dark ? 'ليلي' : 'نهاري'}</span>
+                <button className={'switch' + (dark ? ' on' : '')} onClick={() => setTheme(dark ? 'light' : 'dark')}
+                  aria-label="تبديل المظهر" aria-pressed={dark} />
+              </span>
+            </div>
           </Card>
           <Card>
             <CardHead title="إعادة ضبط البيانات التجريبية" />

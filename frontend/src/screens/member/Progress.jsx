@@ -15,7 +15,7 @@ export default function Progress({ user, onLogout }) {
     api.getProfile().then(setP).catch(() => {});
     api.listSessions().then(setSessions).catch(() => {});
   };
-  useEffect(load, []);
+  useEffect(() => { load(); }, []);
 
   if (!p) return <Shell user={user} onLogout={onLogout} title="تقدمي"><Loader /></Shell>;
 

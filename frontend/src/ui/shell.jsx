@@ -3,6 +3,7 @@ import { I } from './icons.jsx';
 import { BRAND } from '../core/config.js';
 import { navigate, currentRoute } from '../core/router.js';
 import { api } from '../api/index.js';
+import { useTheme } from './theme.js';
 
 export const NAV = {
   member: [
@@ -60,6 +61,7 @@ const ROLE_LABEL = { member: 'عضو', trainer: 'مدرب', owner: 'صاحب ا�
 
 export default function Shell({ user, onLogout, title, sub, actions, children }) {
   const [open, setOpen] = useState(false);
+  const [theme, setTheme] = useTheme();
   const route = currentRoute();
   const groups = NAV[user.role] || [];
 
@@ -115,6 +117,11 @@ export default function Shell({ user, onLogout, title, sub, actions, children })
             </div>
             <div className="top-actions">
               {actions}
+              <button className="icon-btn theme-toggle" onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
+                aria-label={theme === 'dark' ? 'الوضع النهاري' : 'الوضع الليلي'}
+                title={theme === 'dark' ? 'الوضع النهاري' : 'الوضع الليلي'}>
+                {theme === 'dark' ? <I.sun /> : <I.moon />}
+              </button>
               <button className="icon-btn" aria-label="التنبيهات"><I.bell /><i className="dot" /></button>
               <span className="avatar">{(user.name || '?')[0]}</span>
             </div>

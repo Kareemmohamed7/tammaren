@@ -42,7 +42,7 @@ export default function Login({ onLogin }) {
               </div>
               <div>
                 <h2 style={{ fontSize: 24 }}>{BRAND.tagline}</h2>
-                <p className="small" style={{ color: '#C2D0DA', marginTop: 6 }}>
+                <p className="small" style={{ color: 'var(--muted)', marginTop: 6 }}>
                   اشتراكات، تمارين، تغذية، مدربين وحجوزات — في نظام واحد لأربع أدوار: عضو، مدرب، صاحب جيم، ومدير نظام.
                 </p>
               </div>

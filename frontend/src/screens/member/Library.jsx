@@ -44,10 +44,10 @@ export default function Library({ user, onLogout }) {
         <div className="grid g3 mt">
           {filtered.map((e) => (
             <a className="card tight" key={e.id} style={{ display: 'block', cursor: 'pointer' }} onClick={() => navigate('exercise', { id: e.id })}>
-              <div style={{ height: 118, borderRadius: 13, overflow: 'hidden', marginBottom: 10, background: '#0d151c', position: 'relative' }}>
+              <div style={{ height: 118, borderRadius: 13, overflow: 'hidden', marginBottom: 10, background: 'var(--surface-deep)', position: 'relative' }}>
                 <img src={e.poster} alt={e.name} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
                 <span style={{ position: 'absolute', inset: 0, display: 'grid', placeItems: 'center', background: 'rgba(0,0,0,.18)' }}>
-                  <span style={{ width: 40, height: 40, borderRadius: '50%', background: 'rgba(200,247,81,.92)', display: 'grid', placeItems: 'center', color: '#0A1004', fontSize: 15 }}>▶</span>
+                  <span style={{ width: 40, height: 40, borderRadius: '50%', background: 'var(--brand)', display: 'grid', placeItems: 'center', color: 'var(--brand-ink)', fontSize: 15 }}>▶</span>
                 </span>
               </div>
               <b style={{ fontSize: 14 }}>{e.name}</b>

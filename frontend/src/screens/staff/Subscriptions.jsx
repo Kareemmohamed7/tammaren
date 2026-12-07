@@ -10,7 +10,7 @@ export default function Subscriptions({ user, onLogout }) {
   const [members, setMembers] = useState([]);
   const toast = useToast();
   const load = () => { api.listSubscriptions().then(setList).catch(() => {}); api.listMembers().then(setMembers).catch(() => {}); };
-  useEffect(load, []);
+  useEffect(() => { load(); }, []);
 
   const renew = async (memberId, plan) => {
     try { await api.renewSubscription(memberId, plan); toast.show('تم تجديد الاشتراك'); load(); }
