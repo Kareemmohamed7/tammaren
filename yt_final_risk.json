@@ -5,9 +5,10 @@
   "embed": "https://www.youtube-nocookie.com/embed/dEjhCEUEtx8"
  },
  "jump-rope": {
-  "id": "FpE7TbADcYs",
-  "author": "ATHLEAN-X™",
-  "embed": "https://www.youtube-nocookie.com/embed/FpE7TbADcYs"
+  "id": "vEJ7XbbAMAg",
+  "author": "Dayan Kole",
+  "title": "JUMP ROPE LIKE A PRO IN 2 MINUTES l LEARN HOW TO SKIP",
+  "embed": "https://www.youtube-nocookie.com/embed/vEJ7XbbAMAg"
  },
  "elliptical": {
   "id": "YWfswVvOaiI",
@@ -25,9 +26,10 @@
   "embed": "https://www.youtube-nocookie.com/embed/7PCYxd3uhVY"
  },
  "battle-rope": {
-  "id": "sqlJcJfKZJw",
-  "author": "ATHLEAN-X™",
-  "embed": "https://www.youtube-nocookie.com/embed/sqlJcJfKZJw"
+  "id": "pQb2xIGioyQ",
+  "author": "Criticalbench",
+  "title": "Battle Ropes for Beginners (Use Battling Ropes like a Pro!)",
+  "embed": "https://www.youtube-nocookie.com/embed/pQb2xIGioyQ"
  },
  "football-drill": {
   "id": "vtW6vPxaU-w",
@@ -35,9 +37,10 @@
   "embed": "https://www.youtube-nocookie.com/embed/vtW6vPxaU-w"
  },
  "basketball-drill": {
-  "id": "AGj7wEn1jLo",
-  "author": "ATHLEAN-X™",
-  "embed": "https://www.youtube-nocookie.com/embed/AGj7wEn1jLo"
+  "id": "iQ6nRWmbcSE",
+  "author": "BreakthroughBBall",
+  "title": "4 Basketball Shooting Drills with Dribble Moves: Block to Wing Shooting",
+  "embed": "https://www.youtube-nocookie.com/embed/iQ6nRWmbcSE"
  },
  "swim-technique": {
   "id": "ztmWxvDcDM0",
@@ -45,9 +48,10 @@
   "embed": "https://www.youtube-nocookie.com/embed/ztmWxvDcDM0"
  },
  "cycling-outdoor": {
-  "id": "QXtXEug0PLU",
-  "author": "ATHLEAN-X™",
-  "embed": "https://www.youtube-nocookie.com/embed/QXtXEug0PLU"
+  "id": "4ssLDk1eX9w",
+  "author": "Global Cycling Network",
+  "title": "4 Basic Skills For Beginner Cyclists",
+  "embed": "https://www.youtube-nocookie.com/embed/4ssLDk1eX9w"
  },
  "boxing-bag": {
   "id": "CAiue8mqDHI",
@@ -55,9 +59,10 @@
   "embed": "https://www.youtube-nocookie.com/embed/CAiue8mqDHI"
  },
  "kettlebell-sport": {
-  "id": "k8LeYGn9JCQ",
-  "author": "Lebe Stark",
-  "embed": "https://www.youtube-nocookie.com/embed/k8LeYGn9JCQ"
+  "id": "zFMzWvgvpWs",
+  "author": "kettlebellsport",
+  "title": "Kettlebell sport: snatch technique demonstration by Denis Vasiliev",
+  "embed": "https://www.youtube-nocookie.com/embed/zFMzWvgvpWs"
  },
  "hamstring-stretch": {
   "id": "GX7Vz8OWwUI",
@@ -74,15 +79,11 @@
   "author": "ATHLEAN-X™",
   "embed": "https://www.youtube-nocookie.com/embed/ssH35JwmwTM"
  },
- "cat-cow": {
-  "id": "qBpNeNljzM8",
-  "author": "ATHLEAN-X™",
-  "embed": "https://www.youtube-nocookie.com/embed/qBpNeNljzM8"
- },
  "worlds-greatest": {
-  "id": "8rJ-vMZwvv0",
-  "author": "The FARM with Dr. Beau Beard",
-  "embed": "https://www.youtube-nocookie.com/embed/8rJ-vMZwvv0"
+  "id": "-CiWQ2IvY34",
+  "author": "Squat University",
+  "title": "The World's Greatest Stretch (Mobility Exercise) by Squat University",
+  "embed": "https://www.youtube-nocookie.com/embed/-CiWQ2IvY34"
  },
  "neck-mobility": {
   "id": "AD6YTTb5WQY",
@@ -123,5 +124,89 @@
   "id": "asgAWqwC67c",
   "author": "Movement As Medicine",
   "embed": "https://www.youtube-nocookie.com/embed/asgAWqwC67c"
+ },
+ "seated-row": {
+  "id": "lJoozxC0Rns",
+  "author": "PureGym",
+  "title": "How To Do A Seated Cable Row",
+  "embed": "https://www.youtube-nocookie.com/embed/lJoozxC0Rns"
+ },
+ "pec-deck": {
+  "id": "3jYo5cMU3d4",
+  "author": "Max Euceda",
+  "title": "The Chest PEC DEC FLY | Exercise Form Guide",
+  "embed": "https://www.youtube-nocookie.com/embed/3jYo5cMU3d4"
+ },
+ "leg-curl": {
+  "id": "q1cKTmaeQWo",
+  "author": "Colossus Fitness",
+  "title": "How to PROPERLY Hamstring Curl for Muscle Gain & Injury Prevention",
+  "embed": "https://www.youtube-nocookie.com/embed/q1cKTmaeQWo"
+ },
+ "smith-squat": {
+  "id": "AHnX-aimA4E",
+  "author": "ScottHermanFitness",
+  "title": "How To: Smith Machine- Squat",
+  "embed": "https://www.youtube-nocookie.com/embed/AHnX-aimA4E"
+ },
+ "hack-squat": {
+  "id": "OXnMyNG3IkU",
+  "author": "KevTheTrainer",
+  "title": "NEW Planet Fitness Hack Squat Machine (HOW TO USE!)",
+  "embed": "https://www.youtube-nocookie.com/embed/OXnMyNG3IkU"
+ },
+ "calf-machine": {
+  "id": "30ygzcJw4v4",
+  "author": "Anytime Fitness Ashfield",
+  "title": "How To Use: Standing Calf Raise Machine  - AF ASHFIELD",
+  "embed": "https://www.youtube-nocookie.com/embed/30ygzcJw4v4"
+ },
+ "ab-coaster": {
+  "id": "_O1xunCfYEM",
+  "author": "ScottHermanFitness",
+  "title": "How To: Abdominal Crunch (Hammer Strength)",
+  "embed": "https://www.youtube-nocookie.com/embed/_O1xunCfYEM"
+ },
+ "dips": {
+  "id": "85u_8mz5lBA",
+  "author": "One Minute Tutorial",
+  "title": "Parallel Bars Dips: Perfect Form & Common Mistakes",
+  "embed": "https://www.youtube-nocookie.com/embed/85u_8mz5lBA"
+ },
+ "plank": {
+  "id": "6LqqeBtFn9M",
+  "author": "Get Exercise Confident",
+  "title": "How to do the perfect PLANK: technique and common mistakes",
+  "embed": "https://www.youtube-nocookie.com/embed/6LqqeBtFn9M"
+ },
+ "side-plank": {
+  "id": "NXr4Fw8q60o",
+  "author": "Howcast",
+  "title": "How to Do a Side Plank | Ab Workout",
+  "embed": "https://www.youtube-nocookie.com/embed/NXr4Fw8q60o"
+ },
+ "glute-bridge": {
+  "id": "XLXGydU5DdU",
+  "author": "Bupa Health",
+  "title": "How to do a glute bridge | Bupa Health",
+  "embed": "https://www.youtube-nocookie.com/embed/XLXGydU5DdU"
+ },
+ "wall-sit": {
+  "id": "cWTZ8Am1Ee0",
+  "author": "Medbridge",
+  "title": "How to Do a Wall Sit Exercise | 30 Seconds | MedBridge",
+  "embed": "https://www.youtube-nocookie.com/embed/cWTZ8Am1Ee0"
+ },
+ "superman": {
+  "id": "jTNpZIl1qU0",
+  "author": "MoveU",
+  "title": "Proper Back Extension and Superman Form! -MoveU",
+  "embed": "https://www.youtube-nocookie.com/embed/jTNpZIl1qU0"
+ },
+ "hanging-leg-raise": {
+  "id": "Pr1ieGZ5atk",
+  "author": "ATHLEAN-X™",
+  "title": "Hanging Leg Raise | HOW-TO",
+  "embed": "https://www.youtube-nocookie.com/embed/Pr1ieGZ5atk"
  }
 }
