@@ -19,7 +19,7 @@ export default function Exercise({ user, onLogout, route }) {
       <div className="split">
         <div className="stack">
           <Card className="tight">
-            <VideoPlayer src={e.video} poster={e.poster} title={e.name} />
+            <VideoPlayer src={e.video} poster={e.poster} title={e.name} embed={e.embedUrl} />
             <div className="row wrap mt" style={{ gap: 8 }}>
               <Tag tone="brand">{CATEGORIES.find((c) => c.id === e.category)?.name}</Tag>
               <Tag>{MUSCLES.find((m) => m.id === e.muscle)?.name}</Tag>

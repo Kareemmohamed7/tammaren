@@ -56,11 +56,27 @@ export const useToast = () => {
   return { text, show };
 };
 
-export function VideoPlayer({ src, poster, title }) {
+export function VideoPlayer({ src, poster, title, embed }) {
   const ref = useRef(null);
   const [playing, setPlaying] = useState(false);
   const [err, setErr] = useState('');
   const [ready, setReady] = useState(false);
+
+  if (embed) {
+    return (
+      <div className="vplayer">
+        <iframe
+          src={embed + '?rel=0&modestbranding=1'}
+          title={title || 'فيديو توضيحي'}
+          allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+          allowFullScreen
+          loading="lazy"
+          style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', border: 0 }}
+        />
+        <span className="badge-live">فيديو توضيحي</span>
+      </div>
+    );
+  }
 
   const play = async () => {
     const v = ref.current;
