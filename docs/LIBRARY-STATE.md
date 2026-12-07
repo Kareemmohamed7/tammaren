@@ -50,3 +50,14 @@
   checked. Plan for the next pass: for each exercise, prefer channels that are male-presenter
   only, check the thumbnail sheet, and drop any exercise with no clean male demo rather than
   ship it. Sections at risk of falling under 6: cardio, mobility, sports.
+
+## Male-presenter hunt (Dec 7, 13:17 EET)
+- Ran biased searches (channel names appended per exercise) for the 25 at-risk cardio/sports/mobility
+  exercises: `docs/library/yt_bias_order.json` + `yt-bias.jpg` (72 thumbnails). Plenty of male-only
+  demos exist in that pool, so the hunt works; the picking has to stay per exercise.
+- First auto-pick pass produced wrong picks (Dr. Andrea Furlan for stairs, Dr. Dawn for cat-cow,
+  a rodent thumbnail for the two treadmill entries, a woman on the foam-roll pick), which is why the
+  rule is: pick from the sheet by eye, never by channel name or index alone. `yt-final.jpg` is that
+  audit sheet; 4 of the 23 risk picks still fail it.
+- Remaining work: finish the by-eye pick for the 4 failures (foam-roll, treadmill-walk, treadmill-run
+  and one graphic-only tennis/stair pick), then wire catalog.js + gate + deploy + per-section check.
