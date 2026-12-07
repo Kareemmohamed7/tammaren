@@ -1,0 +1,80 @@
+{
+ "stationary-bike": [
+  {
+   "id": "csNeUKYBW0E",
+   "author": "Studio SWEAT",
+   "title": "How to Set up your Spinning® Bike | Quick, Easy & Proper Indoor Cycling Bike Setup & Basic Bike Fit",
+   "ok": true
+  },
+  {
+   "id": "UuOCJlwkeXA",
+   "author": "Spinning",
+   "title": "How To Set Up Your Bike",
+   "ok": true
+  },
+  {
+   "id": "gWosN1CY4bg",
+   "author": "Zero Healthcare_Official",
+   "title": "Zero Healthcare™ Fitness Tips At Home | How To Use A Spin Bike Correctly",
+   "ok": true
+  },
+  {
+   "id": "1VYhyppWTDc",
+   "author": "Global Cycling Network",
+   "title": "How To Perform A Basic Bike Fit",
+   "ok": true
+  }
+ ],
+ "treadmill-walk": [
+  {
+   "id": "jkJkmy8IHXU",
+   "author": "Clegg & Guest Physical Therapy",
+   "title": "How to Walk Properly on a Treadmill to Reduce Pain | Expert Tips for Comfort and Relief",
+   "ok": true
+  },
+  {
+   "id": "EZ7OkjYGhdY",
+   "author": "Rehab and Revive",
+   "title": "You're Using the Treadmill WRONG | Physical Therapist Teaches How To Maximize Your Workout Safely",
+   "ok": true
+  },
+  {
+   "id": "9ccVxEvWtpA",
+   "author": "VIVEHealthandFitness",
+   "title": "How to properly walk on incline on a treadmill",
+   "ok": true
+  },
+  {
+   "id": "2BfbiyIKnK4",
+   "author": "Bob & Brad",
+   "title": "Physical Therapist Shows How to Walk Correctly",
+   "ok": true
+  }
+ ],
+ "foam-roll": [
+  {
+   "id": "asgAWqwC67c",
+   "author": "Movement As Medicine",
+   "title": "How To Foam Roll Your Quads",
+   "ok": true
+  },
+  {
+   "id": "7FoLY0EgdqI",
+   "author": "Rehab and Revive",
+   "title": "The RIGHT Way To Foam Roll Your Quads | Physical Therapist Teaches Foam Rolling Technique",
+   "ok": true
+  },
+  {
+   "id": "D67EaqRR-fY",
+   "author": "Peak Functional",
+   "title": "How to Foam Roll Quadriceps | Relieve Quad Tightness",
+   "ok": true
+  },
+  {
+   "id": "1XzS9y-vJD8",
+   "author": "TriggerPoint",
+   "title": "How To Foam Roll Your Quads with TriggerPoint RUSH",
+   "ok": true
+  }
+ ]
+}
