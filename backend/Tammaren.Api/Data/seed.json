@@ -1,0 +1,919 @@
+{
+ "exercises": [
+  {
+   "id": "lat-pulldown",
+   "nameAr": "سحب أمامي (لات بول داون)",
+   "nameEn": "Lat Pulldown",
+   "category": "machines",
+   "muscle": "back",
+   "equipment": "جهاز كابل",
+   "level": "beginner",
+   "video": "media/lat-pulldown.mp4",
+   "poster": "media/lat-pulldown.jpg",
+   "sets": 4,
+   "reps": "10–12",
+   "rest": 90,
+   "steps": [
+    "اقعد وثبّت الفخذ تحت الوسادة",
+    "امسك البار بقبضة أوسع من الكتف",
+    "اسحب البار لحد أعلى الصدر",
+    "ارجع ببطء من غير ما تفلت الوزن"
+   ],
+   "mistakes": [
+    "السحب للخلف ورا الرقبة",
+    "استخدام تمايل الجسم",
+    "رفع الكتف ناحية الأذن"
+   ],
+   "note": "لو عندك ضغط مرتفع، ما تحبسش النفس وقت السحب.",
+   "alternatives": [
+    "pull-up"
+   ],
+   "credit": "فيديو: Wikimedia Commons — CC BY / CC BY-SA"
+  },
+  {
+   "id": "leg-press",
+   "nameAr": "ليج برس 45 درجة",
+   "nameEn": "45° Leg Press",
+   "category": "machines",
+   "muscle": "legs",
+   "equipment": "جهاز ليج برس",
+   "level": "beginner",
+   "video": "media/leg-press.mp4",
+   "poster": "media/leg-press.jpg",
+   "sets": 4,
+   "reps": "10–12",
+   "rest": 120,
+   "steps": [
+    "اقعد وظهرك ملاصق للظهرية",
+    "حط رجلك بعرض الكتف على المنصة",
+    "انزل بتحكم لحد زاوية 90 درجة",
+    "ادفع من غير ما تقفل الركبة بقوة"
+   ],
+   "mistakes": [
+    "رفع الحوض عن المقعد",
+    "قفل الركبة بعنف",
+    "نزول أعمق من المدى المريح"
+   ],
+   "note": "لو عندك ضغط، اطلع الزفير مع الدفع.",
+   "alternatives": [
+    "barbell-squat"
+   ],
+   "credit": "فيديو: Wikimedia Commons — CC BY / CC BY-SA"
+  },
+  {
+   "id": "leg-extension",
+   "nameAr": "تمديد الرجل",
+   "nameEn": "Leg Extension",
+   "category": "machines",
+   "muscle": "legs",
+   "equipment": "جهاز",
+   "level": "beginner",
+   "video": "media/leg-extension.mp4",
+   "poster": "media/leg-extension.jpg",
+   "sets": 3,
+   "reps": "12–15",
+   "rest": 75,
+   "steps": [
+    "اضبط المقعد بحيث الركبة على المحور",
+    "مد الرجل لفوق بتحكم",
+    "اثبت ثانية في الأعلى",
+    "نزّل ببطء"
+   ],
+   "mistakes": [
+    "دفع الوزن بالجسم",
+    "مد سريع",
+    "وزن كبير يسبب ألم في الركبة"
+   ],
+   "note": "مناسب كتمرين عزل بعد التمارين المركبة.",
+   "alternatives": [
+    "leg-press"
+   ],
+   "credit": "فيديو: Wikimedia Commons — CC BY / CC BY-SA"
+  },
+  {
+   "id": "incline-press",
+   "nameAr": "بنش مايل (إنكلاين)",
+   "nameEn": "Incline Press",
+   "category": "machines",
+   "muscle": "chest",
+   "equipment": "جهاز / بار",
+   "level": "intermediate",
+   "video": "media/incline-press.mp4",
+   "poster": "media/incline-press.jpg",
+   "sets": 3,
+   "reps": "10–12",
+   "rest": 100,
+   "steps": [
+    "اضبط البنش على ميل 30–45 درجة",
+    "امسك البار بعرض الكتف",
+    "نزّل لحد أعلى الصدر",
+    "ادفع لفوق بتحكم"
+   ],
+   "mistakes": [
+    "ميل كبير يحوّل التمرين للكتف",
+    "نزول البار على الرقبة",
+    "رفع الحوض"
+   ],
+   "note": "بيشتغل أعلى الصدر أكتر من البنش المستوي.",
+   "alternatives": [
+    "bench-press",
+    "push-up"
+   ],
+   "credit": "فيديو: Wikimedia Commons — CC BY / CC BY-SA"
+  },
+  {
+   "id": "barbell-squat",
+   "nameAr": "سكوات بالبار",
+   "nameEn": "Barbell Back Squat",
+   "category": "free",
+   "muscle": "legs",
+   "equipment": "بار + أوزان",
+   "level": "intermediate",
+   "video": "media/squat.mp4",
+   "poster": "media/squat.jpg",
+   "sets": 4,
+   "reps": "8–10",
+   "rest": 120,
+   "steps": [
+    "قف والبار على أعلى الظهر مش على الرقبة",
+    "افتح رجليك بعرض الكتف شوية زيادة",
+    "انزل بالحوض لتحت لحد ما الفخذ يوازي الأرض",
+    "اطلع بدفع الأرض بكعبك مع شد البطن"
+   ],
+   "mistakes": [
+    "نزول الركبة لجوّه بشكل مبالغ",
+    "تقويس الظهر تحت الحمل",
+    "رفع الكعب عن الأرض"
+   ],
+   "note": "لو عندك ضغط مرتفع، خُد نفس طبيعي وما تحبسش النفس تحت الحمل.",
+   "alternatives": [
+    "leg-press"
+   ],
+   "credit": "فيديو: Wikimedia Commons — CC BY-SA"
+  },
+  {
+   "id": "bench-press",
+   "nameAr": "بنش برس بالبار",
+   "nameEn": "Barbell Bench Press",
+   "category": "free",
+   "muscle": "chest",
+   "equipment": "بار + بنش",
+   "level": "intermediate",
+   "video": "media/bench-press.mp4",
+   "poster": "media/bench-press.jpg",
+   "sets": 4,
+   "reps": "8–10",
+   "rest": 120,
+   "steps": [
+    "استلقي وثبّت الكتفين والرجلين على الأرض",
+    "قبضة أوسع من الكتف شوية",
+    "نزّل البار لحد منتصف الصدر بتحكم",
+    "ادفع لفوق من غير ما ترفع الحوض"
+   ],
+   "mistakes": [
+    "رفع الحوض عن البنش",
+    "نزول البار على الرقبة",
+    "فتح الكوع لـ90 درجة بالكامل"
+   ],
+   "note": "لو عندك ضغط مرتفع، ابدأ بأوزان خفيفة وكرر أكثر، وتوقف لو حسّيت بدوخة.",
+   "alternatives": [
+    "push-up",
+    "incline-press"
+   ],
+   "credit": "فيديو: Wikimedia Commons — CC BY-SA"
+  },
+  {
+   "id": "deadlift",
+   "nameAr": "رفعة ميتة",
+   "nameEn": "Deadlift",
+   "category": "free",
+   "muscle": "back",
+   "equipment": "بار + أوزان",
+   "level": "advanced",
+   "video": "media/deadlift.mp4",
+   "poster": "media/deadlift.jpg",
+   "sets": 3,
+   "reps": "5–6",
+   "rest": 150,
+   "steps": [
+    "البار قريب من السمانة",
+    "امسك البار وقفل ظهرك قبل الرفع",
+    "ادفع الأرض برجلك وارفع البار ملاصق لجسمك",
+    "انزل بنفس المسار ببطء"
+   ],
+   "mistakes": [
+    "تقويس الظهر",
+    "رفع البار بعيد عن الجسم",
+    "الاعتماد على الظهر بدل الرجل"
+   ],
+   "note": "لو عندك مشكلة في الضغط، خلي الوزن معتدل وخُد راحة كافية بين المجموعات.",
+   "alternatives": [
+    "lat-pulldown"
+   ],
+   "credit": "فيديو: Wikimedia Commons — CC BY-SA"
+  },
+  {
+   "id": "shoulder-press",
+   "nameAr": "كتف برس بالبار",
+   "nameEn": "Barbell Shoulder Press",
+   "category": "free",
+   "muscle": "shoulders",
+   "equipment": "بار + أوزان",
+   "level": "intermediate",
+   "video": "media/shoulder-press.mp4",
+   "poster": "media/shoulder-press.jpg",
+   "sets": 4,
+   "reps": "8–10",
+   "rest": 90,
+   "steps": [
+    "قف والبار عند أعلى الصدر",
+    "شد البطن وثبّت الحوض",
+    "ارفع البار لفوق لحد ما الكوع يقفل",
+    "نزّل بتحكم لنفس المكان"
+   ],
+   "mistakes": [
+    "تقويس أسفل الظهر",
+    "استخدام دفعة من الرجل",
+    "نزول البار لتحت الرقبة"
+   ],
+   "note": "لو عندك ضغط مرتفع، اطلع الزفير مع الرفع وما تحبسش النفس.",
+   "alternatives": [
+    "db-shoulder-press"
+   ],
+   "credit": "فيديو: Wikimedia Commons — CC BY-SA"
+  },
+  {
+   "id": "db-shoulder-press",
+   "nameAr": "كتف برس بالدمبل",
+   "nameEn": "Dumbbell Shoulder Press",
+   "category": "free",
+   "muscle": "shoulders",
+   "equipment": "دمبل",
+   "level": "beginner",
+   "video": "media/db-shoulder-press.mp4",
+   "poster": "media/db-shoulder-press.jpg",
+   "sets": 3,
+   "reps": "10–12",
+   "rest": 90,
+   "steps": [
+    "اقعد على بنش بظهر مستقيم",
+    "الدمبل عند مستوى الأذن",
+    "ارفع لفوق من غير ما تقفل الكوع بقوة",
+    "نزّل ببطء"
+   ],
+   "mistakes": [
+    "رفع الكتف ناحية الأذن",
+    "تسريع النزول",
+    "مدى حركة قصير"
+   ],
+   "note": "مناسب كبداية لو الكتف حساس، ابدأ بوزن خفيف.",
+   "alternatives": [
+    "shoulder-press"
+   ],
+   "credit": "فيديو: Wikimedia Commons — CC BY-SA"
+  },
+  {
+   "id": "ez-curl",
+   "nameAr": "بايسبس بالبار المتعرج",
+   "nameEn": "EZ Bar Curl",
+   "category": "free",
+   "muscle": "arms",
+   "equipment": "بار متعرج",
+   "level": "beginner",
+   "video": "media/ez-curl.mp4",
+   "poster": "media/ez-curl.jpg",
+   "sets": 3,
+   "reps": "10–12",
+   "rest": 75,
+   "steps": [
+    "قف والبار في إيدك بقبضة مريحة",
+    "الكوع ثابت جنب جسمك",
+    "اطلع البار بالبايسبس بس",
+    "نزّل ببطء لحد الامتداد الكامل"
+   ],
+   "mistakes": [
+    "تحريك الكوع",
+    "استخدام دفعة من الظهر",
+    "نطاق حركة نصفي"
+   ],
+   "note": "لو عندك سكر، خُد بالك من هبوط السكر بعد التمرين وخُد وجبة خفيفة بعده.",
+   "alternatives": [
+    "pull-up"
+   ],
+   "credit": "فيديو: Wikimedia Commons — CC BY-SA"
+  },
+  {
+   "id": "farmer-walk",
+   "nameAr": "مشي المزارع",
+   "nameEn": "Kettlebell Farmer Walk",
+   "category": "free",
+   "muscle": "full",
+   "equipment": "كيتل بل",
+   "level": "beginner",
+   "video": "media/farmer-walk.mp4",
+   "poster": "media/farmer-walk.jpg",
+   "sets": 3,
+   "reps": "30–40 متر",
+   "rest": 90,
+   "steps": [
+    "امسك وزن في كل إيد",
+    "امشي بخطوة طبيعية وظهر مستقيم",
+    "ثبّت الكتف لتحت",
+    "حافظ على التنفس"
+   ],
+   "mistakes": [
+    "ميل الجسم لجنب واحد",
+    "رفع الكتف",
+    "خطوات سريعة وغير ثابتة"
+   ],
+   "note": "تمرين ضغط دم خفيف ومفيد للقلب، بس ابدأ بوزن صغير وقيس ضغطك قبل وبعد.",
+   "alternatives": [
+    "kb-swing"
+   ],
+   "credit": "فيديو: Wikimedia Commons — CC BY-SA"
+  },
+  {
+   "id": "kb-swing",
+   "nameAr": "كيتل بل سوينج",
+   "nameEn": "Kettlebell Swing",
+   "category": "free",
+   "muscle": "full",
+   "equipment": "كيتل بل",
+   "level": "intermediate",
+   "video": "media/kb-swing.mp4",
+   "poster": "media/kb-swing.jpg",
+   "sets": 4,
+   "reps": "12–15",
+   "rest": 90,
+   "steps": [
+    "قف بمسافة أوسع من الكتف",
+    "الحركة من الحوض مش من الكوع",
+    "ادفع الحوض لقدام والكيتل يطلع لحد الصدر",
+    "خلي الظهر مستقيم طول الوقت"
+   ],
+   "mistakes": [
+    "استخدام الكتف في الرفع",
+    "تقويس الظهر",
+    "نزول عميق بالركبة زي السكوات"
+   ],
+   "note": "لو عندك ضغط مرتفع، خُد راحة أطول بين المجموعات وراقب التنفس.",
+   "alternatives": [
+    "farmer-walk"
+   ],
+   "credit": "فيديو: Wikimedia Commons — CC BY-SA"
+  },
+  {
+   "id": "kb-snatch",
+   "nameAr": "كيتل بل سناتش",
+   "nameEn": "Kettlebell Snatch",
+   "category": "free",
+   "muscle": "full",
+   "equipment": "كيتل بل",
+   "level": "advanced",
+   "video": "media/kb-snatch.mp4",
+   "poster": "media/kb-snatch.jpg",
+   "sets": 3,
+   "reps": "6–8 لكل إيد",
+   "rest": 120,
+   "steps": [
+    "ابدأ بتمرير الكيتل بين الرجلين",
+    "طلع بقوة من الحوض",
+    "لف الكيتل فوق الرأس بهدوء",
+    "نزّل بتحكم"
+   ],
+   "mistakes": [
+    "ضرب الكيتل على الرسغ",
+    "الاعتماد على الكتف",
+    "فقدان التوازن"
+   ],
+   "note": "مش تمرين بداية — اتعلمه مع مدرب الأول.",
+   "alternatives": [
+    "kb-swing"
+   ],
+   "credit": "فيديو: Wikimedia Commons — CC BY-SA"
+  },
+  {
+   "id": "kb-swing-classic",
+   "nameAr": "كيتل بل سوينج (نسخة تقليدية)",
+   "nameEn": "Conventional Kettlebell Swing",
+   "category": "free",
+   "muscle": "full",
+   "equipment": "كيتل بل",
+   "level": "beginner",
+   "video": "media/kb-swing2.mp4",
+   "poster": "media/kb-swing2.jpg",
+   "sets": 3,
+   "reps": "15",
+   "rest": 75,
+   "steps": [
+    "قف والكيتل قدامك على الأرض",
+    "امسكه بإيدين وارجعه بين الرجلين",
+    "ادفع الحوض لقدام والكيتل يطلع لحد الصدر",
+    "خلي ظهرك مستقيم واتنفس"
+   ],
+   "mistakes": [
+    "رفع بالكتف",
+    "تقويس الظهر",
+    "نزول بالركبة زي السكوات"
+   ],
+   "note": "نسخة أهدى من السوينج العالي، مناسبة كبداية للكارديو والأوزان.",
+   "alternatives": [
+    "kb-swing"
+   ],
+   "credit": "فيديو: Wikimedia Commons — CC BY-SA"
+  },
+  {
+   "id": "push-up",
+   "nameAr": "ضغط أرض",
+   "nameEn": "Push-up",
+   "category": "calisthenics",
+   "muscle": "chest",
+   "equipment": "وزن الجسم",
+   "level": "beginner",
+   "video": "media/push-up.mp4",
+   "poster": "media/push-up.jpg",
+   "sets": 3,
+   "reps": "10–15",
+   "rest": 60,
+   "steps": [
+    "كفوف تحت الكتف بمسافة أوسع شوية",
+    "جسمك خط مستقيم من الرأس للكعب",
+    "انزل لحد ما الصدر يقرب من الأرض",
+    "اطلع من غير ما ترفع الحوض"
+   ],
+   "mistakes": [
+    "رفع الحوض لفوق",
+    "نزول نصفي",
+    "فتح الكوع لـ90 درجة"
+   ],
+   "note": "لو عندك ضغط مرتفع، اتنفس بانتظام وما تحبسش نفسك.",
+   "alternatives": [
+    "incline-press",
+    "bench-press"
+   ],
+   "credit": "فيديو: Wikimedia Commons — CC BY / CC BY-SA"
+  },
+  {
+   "id": "pull-up",
+   "nameAr": "عقلة",
+   "nameEn": "Pull-up",
+   "category": "calisthenics",
+   "muscle": "back",
+   "equipment": "عقلة",
+   "level": "advanced",
+   "video": "media/pull-up.mp4",
+   "poster": "media/pull-up.jpg",
+   "sets": 3,
+   "reps": "5–8",
+   "rest": 120,
+   "steps": [
+    "امسك البار بقبضة أوسع من الكتف",
+    "اسحب جسمك لحد ما ذقنك تعدي البار",
+    "نزّل بتحكم للامتداد الكامل",
+    "ما تتأرجحش"
+   ],
+   "mistakes": [
+    "التأرجح",
+    "مدى حركة قصير",
+    "شد الرقبة لقدام"
+   ],
+   "note": "لو مش قادر تعمل عقلة كاملة، استخدم مساعدة أو بديل السحب الأمامي.",
+   "alternatives": [
+    "lat-pulldown"
+   ],
+   "credit": "فيديو: Wikimedia Commons — CC BY / CC BY-SA"
+  },
+  {
+   "id": "leg-raises",
+   "nameAr": "رفع الرجلين معلّق",
+   "nameEn": "Hanging Leg Raises",
+   "category": "calisthenics",
+   "muscle": "core",
+   "equipment": "عقلة",
+   "level": "intermediate",
+   "video": "media/leg-raises.mp4",
+   "poster": "media/leg-raises.jpg",
+   "sets": 3,
+   "reps": "8–12",
+   "rest": 75,
+   "steps": [
+    "امسك البار واتدلع بثبات",
+    "ارفع رجلك لفوق بتحكم",
+    "اثبت ثانية في الأعلى",
+    "نزّل ببطء من غير تأرجح"
+   ],
+   "mistakes": [
+    "التأرجح",
+    "استخدام الدفع",
+    "رفع نصفي"
+   ],
+   "note": "لو عندك ضغط، خُد راحة كافية بين المجموعات.",
+   "alternatives": [
+    "sprawl"
+   ],
+   "credit": "فيديو: Wikimedia Commons — CC BY / CC BY-SA"
+  },
+  {
+   "id": "burpee",
+   "nameAr": "بيربي",
+   "nameEn": "Burpee",
+   "category": "calisthenics",
+   "muscle": "full",
+   "equipment": "وزن الجسم",
+   "level": "intermediate",
+   "video": "media/burpee.mp4",
+   "poster": "media/burpee.jpg",
+   "sets": 4,
+   "reps": "10–12",
+   "rest": 75,
+   "steps": [
+    "من الوقوف، انزل بكفوفك على الأرض",
+    "ارمي رجلك للخلف لوضع البلانك",
+    "اعمل ضغط صغير لو تقدر",
+    "ارجع واقف واقفز"
+   ],
+   "mistakes": [
+    "تقويس الظهر",
+    "ترك الحوض ينزل في البلانك",
+    "سرعة من غير تحكم"
+   ],
+   "note": "تمرين كارديو قوي — لو عندك ضغط مرتفع، خليه ببطء وخُد راحة أطول.",
+   "alternatives": [
+    "sprawl",
+    "push-up"
+   ],
+   "credit": "فيديو: Wikimedia Commons — CC BY / CC BY-SA"
+  },
+  {
+   "id": "sprawl",
+   "nameAr": "سبرول (بديل البيربي)",
+   "nameEn": "Sprawl",
+   "category": "calisthenics",
+   "muscle": "full",
+   "equipment": "وزن الجسم",
+   "level": "beginner",
+   "video": "media/sprawl.mp4",
+   "poster": "media/sprawl.jpg",
+   "sets": 3,
+   "reps": "8–10",
+   "rest": 75,
+   "steps": [
+    "من الوقوف، حط كفوفك على الأرض",
+    "ارمي رجلك للخلف لوضع البلانك",
+    "ارجع رجلك تحت جسمك",
+    "قف من غير قفزة"
+   ],
+   "mistakes": [
+    "هبوط الحوض",
+    "خطوات سريعة",
+    "توقف التنفس"
+   ],
+   "note": "بديل أقل شدة من البيربي، مناسب لو الوزن عالي أو الضغط مش مستقر.",
+   "alternatives": [
+    "burpee"
+   ],
+   "credit": "فيديو: Wikimedia Commons — CC BY / CC BY-SA"
+  },
+  {
+   "id": "boxing-bag",
+   "nameAr": "ملاكمة تدريب",
+   "nameEn": "Boxing Training",
+   "category": "cardio",
+   "muscle": "full",
+   "equipment": "جونتي + كيس",
+   "level": "intermediate",
+   "video": "media/boxing.mp4",
+   "poster": "media/boxing.jpg",
+   "sets": 3,
+   "reps": "3 دقائق",
+   "rest": 60,
+   "steps": [
+    "لف الرسغ كويس جوه الجونتي",
+    "خليك خفيف على رجلك",
+    "اضرب من الكتف مش من الذراع بس",
+    "خُد نفس مع كل ضربة"
+   ],
+   "mistakes": [
+    "قفل الكوع بقوة",
+    "الضرب من غير حركة الرجل",
+    "إهمال الرسغ"
+   ],
+   "note": "لو عندك ضغط مرتفع، ابدأ 3 جولات خفيفة وراقب ضغطك بعد التمرين.",
+   "alternatives": [
+    "burpee"
+   ],
+   "credit": "فيديو: Wikimedia Commons — CC BY-SA"
+  },
+  {
+   "id": "freestyle-swim",
+   "nameAr": "سباحة حرة",
+   "nameEn": "Front Crawl",
+   "category": "sports",
+   "muscle": "full",
+   "equipment": "حمام سباحة",
+   "level": "intermediate",
+   "video": "media/freestyle.mp4",
+   "poster": "media/freestyle.jpg",
+   "sets": 6,
+   "reps": "50 متر",
+   "rest": 45,
+   "steps": [
+    "خُد نفس لجنبك مش لقدام",
+    "لف الجسم مع الذراع",
+    "ادفع الماء من تحت",
+    "خلي رجلك حركة صغيرة مستمرة"
+   ],
+   "mistakes": [
+    "رفع الرأس عالي",
+    "حبس النفس لفترة طويلة",
+    "رجول مش مرتخية"
+   ],
+   "note": "السباحة من أفضل التمارين لو عندك مشاكل في المفاصل. لو عندك سكر، خُد حاجة خفيفة قبل النزول.",
+   "alternatives": [
+    "butterfly-swim"
+   ],
+   "credit": "فيديو: Wikimedia Commons — CC BY-SA"
+  },
+  {
+   "id": "butterfly-swim",
+   "nameAr": "سباحة فراشة",
+   "nameEn": "Butterfly Stroke",
+   "category": "sports",
+   "muscle": "full",
+   "equipment": "حمام سباحة",
+   "level": "advanced",
+   "video": "media/butterfly.mp4",
+   "poster": "media/butterfly.jpg",
+   "sets": 4,
+   "reps": "25 متر",
+   "rest": 60,
+   "steps": [
+    "حركة موحدة بالإيدين",
+    "طلّع الكتف من الماء بسرعة",
+    "حركة دلفين بسيطة من الحوض",
+    "خُد نفس في التوقيت الصح"
+   ],
+   "mistakes": [
+    "رفع الرأس لقدام",
+    "حركة رجل من الركبة بس",
+    "إجهاد سريع بدون تسخين"
+   ],
+   "note": "تمرين شدة عالية — مش مناسب للبداية.",
+   "alternatives": [
+    "freestyle-swim"
+   ],
+   "credit": "فيديو: Wikimedia Commons — CC BY-SA"
+  },
+  {
+   "id": "kb-windmill",
+   "nameAr": "ويند ميل بالكيتل",
+   "nameEn": "Kettlebell Windmill",
+   "category": "mobility",
+   "muscle": "core",
+   "equipment": "كيتل بل خفيف",
+   "level": "intermediate",
+   "video": "media/windmill.mp4",
+   "poster": "media/windmill.jpg",
+   "sets": 3,
+   "reps": "5 لكل ناحية",
+   "rest": 60,
+   "steps": [
+    "امسك الكيتل فوق رأسك بإيد واحدة",
+    "لف رجلك الأمامية شوية للخارج",
+    "انزل بالجسم لجنب واحد ببطء",
+    "ارجع بتحكم"
+   ],
+   "mistakes": [
+    "لف الظهر",
+    "نزول سريع",
+    "وزن كبير في البداية"
+   ],
+   "note": "تمرين موبيليتي وثبات للكتف والحوض، خليه بوزن خفيف.",
+   "alternatives": [
+    "leg-raises"
+   ],
+   "credit": "فيديو: Wikimedia Commons — CC BY-SA"
+  }
+ ],
+ "trainers": [
+  {
+   "id": "t1",
+   "name": "كابتن أحمد سمير",
+   "title": "مدرب حديد وقوة",
+   "specialty": "قوة وحديد",
+   "years": 8,
+   "rating": 4.9,
+   "sessions": 1240,
+   "price": 250,
+   "image": "img/trainer-1.jpg",
+   "bio": "مدرب معتمد في تدريب القوة، متخصص في رفع الأثقال وتصحيح الحركة للمبتدئين. بيبني الخطط على أساس الوزن والطول والحالة الصحية.",
+   "certs": [
+    "شهادة تدريب قوة معتمدة",
+    "إسعافات أولية"
+   ],
+   "availability": [
+    {
+     "day": "السبت",
+     "slots": [
+      "10:00",
+      "12:00",
+      "18:00"
+     ]
+    },
+    {
+     "day": "الأحد",
+     "slots": [
+      "10:00",
+      "18:00",
+      "20:00"
+     ]
+    },
+    {
+     "day": "الثلاثاء",
+     "slots": [
+      "12:00",
+      "18:00"
+     ]
+    },
+    {
+     "day": "الخميس",
+     "slots": [
+      "10:00",
+      "20:00"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "name": "كابتن محمود عبد الله",
+   "title": "مدرب كاليسثينيس",
+   "specialty": "كاليسثينيس ووزن الجسم",
+   "years": 6,
+   "rating": 4.8,
+   "sessions": 860,
+   "price": 200,
+   "image": "img/trainer-2.jpg",
+   "bio": "متخصص في تمارين وزن الجسم والعقلة والضغط، وبيبني خطط للمبتدئين اللي مش عايزين أوزان تقيلة.",
+   "certs": [
+    "مدرب كاليسثينيس",
+    "تغذية رياضية أساسية"
+   ],
+   "availability": [
+    {
+     "day": "الأحد",
+     "slots": [
+      "09:00",
+      "11:00"
+     ]
+    },
+    {
+     "day": "الاثنين",
+     "slots": [
+      "18:00",
+      "19:00"
+     ]
+    },
+    {
+     "day": "الأربعاء",
+     "slots": [
+      "11:00",
+      "18:00"
+     ]
+    },
+    {
+     "day": "الجمعة",
+     "slots": [
+      "10:00"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "name": "كابتن يوسف حسن",
+   "title": "مدرب تأهيل وإصابات",
+   "specialty": "تأهيل وموبيليتي",
+   "years": 10,
+   "rating": 4.9,
+   "sessions": 1530,
+   "price": 300,
+   "image": "img/trainer-3.jpg",
+   "bio": "مدرب تأهيل حركي، بيشتغل مع حالات الضغط والسكر والإصابات القديمة، وبيبني برامج خفيفة تدريجية.",
+   "certs": [
+    "تأهيل حركي",
+    "تدريب للمرضى المزمنين"
+   ],
+   "availability": [
+    {
+     "day": "السبت",
+     "slots": [
+      "09:00",
+      "13:00"
+     ]
+    },
+    {
+     "day": "الثلاثاء",
+     "slots": [
+      "09:00",
+      "17:00"
+     ]
+    },
+    {
+     "day": "الخميس",
+     "slots": [
+      "09:00",
+      "13:00"
+     ]
+    }
+   ]
+  }
+ ],
+ "services": [
+  {
+   "id": "training",
+   "name": "جلسة تدريب شخصي",
+   "price": 250,
+   "minutes": 60,
+   "desc": "جلسة فردية مع مدرب مختار داخل الجيم"
+  },
+  {
+   "id": "spa",
+   "name": "جلسة سبا",
+   "price": 350,
+   "minutes": 60,
+   "desc": "استرخاء عضلي بعد التمرين"
+  },
+  {
+   "id": "massage",
+   "name": "مساج رياضي",
+   "price": 400,
+   "minutes": 60,
+   "desc": "مساج لاستشفاء العضلات"
+  },
+  {
+   "id": "hijama",
+   "name": "حجامة",
+   "price": 450,
+   "minutes": 45,
+   "desc": "حجامة جافة بإشراف مختص"
+  }
+ ],
+ "knowledge": [
+  {
+   "topic": "safety",
+   "keywords": "ألم|الم|وجع|إصابة|اصابة|دوخة|دوخه",
+   "answer": "لو حسّيت بألم حاد أو دوخة، وقّف التمرين فورًا. الألم العضلي الخفيف بعد التمرين طبيعي، لكن ألم المفصل أو ألم في الصدر مش طبيعي ولازم تشوف دكتور. أنا مساعد رياضي مش بديل عن الطبيب."
+  },
+  {
+   "topic": "bp",
+   "keywords": "ضغط|الضغط",
+   "answer": "مع ضغط الدم المرتفع: تجنّب حبس النفس تحت الوزن، خُد راحة أطول بين المجموعات، وابدأ بأوزان معتدلة وتكرارات أعلى. قيس ضغطك قبل وبعد التمرين، ولو الرقم عالي جدًا في يوم، خلّيها مشي خفيف بس. التوصيات دي عامة ومحتاجة موافقة طبيبك."
+  },
+  {
+   "topic": "diabetes",
+   "keywords": "سكر|السكر|سكري",
+   "answer": "مع السكر: خُد وجبة خفيفة قبل التمرين لو هتتمرن على معدة فاضية، وخُد معاك حاجة سكرية سريعة، واتمرن في وقت ثابت من اليوم. راقب السكر قبل وبعد التمرين. الكلام ده عام ومش بديل عن تعليمات طبيبك."
+  },
+  {
+   "topic": "protein",
+   "keywords": "بروتين|البروتين",
+   "answer": "البروتين اليومي المعتاد للتمرين: من 1.2 لـ 1.6 جرام لكل كيلو من وزنك. لو وزنك 70 كجم يبقى حوالي 85–110 جرام في اليوم، موزعة على الوجبات: بيض، فراخ، سمك، لبن، عدس، فول."
+  },
+  {
+   "topic": "weight-loss",
+   "keywords": "تخسيس|أخس|اخس|دهون",
+   "answer": "التخسيس = عجز بسيط في السعرات + مقاومة للعضلات. ابدأ بخطة فيها 3–4 أيام حديد وكارديو خفيف، وقلّل السعرات حوالي 300–500 في اليوم، وخُد بروتين كافي. التغيير التدريجي أأمن وأثبت من الدايت القاسي."
+  },
+  {
+   "topic": "muscle",
+   "keywords": "تضخيم|عضل|كتلة",
+   "answer": "للتضخيم: زيادة سعرات بسيطة (200–300 فوق احتياجك)، بروتين كافي، وتمارين مركبة زي السكوات والبنش والرفعة الميتة، ونام 7–8 ساعات. التقدم في الوزن أسبوعيًا بمعدل بسيط."
+  },
+  {
+   "topic": "rest",
+   "keywords": "راحة|الراحة|بين المجموعات",
+   "answer": "الراحة المعتادة: 60–90 ثانية في تمارين العزل، و120–150 ثانية في التمارين المركبة زي السكوات والبنش. لو التمرين هدفه قوة، خُد راحة أطول."
+  },
+  {
+   "topic": "cardio",
+   "keywords": "كارديو|جري|مشي",
+   "answer": "الكارديو: 20–30 دقيقة مشي سريع 3 مرات في الأسبوع بداية آمنة لأغلب الناس. لو هدفك حرق دهون، ضيف كارديو بعد الحديد مش قبله، وابدأ بشدة متوسطة."
+  },
+  {
+   "topic": "supplements",
+   "keywords": "مكمل|مكملات|كرياتين|واي",
+   "answer": "المكملات مش ضرورية. الأكل الأول. لو هتاخد حاجة، البروتين الباودر أسهل حاجة، والكرياتين له أدلة كويسة، لكن مع الضغط أو أي مرض مزمن لازم تسأل طبيبك قبل أي مكمل."
+  },
+  {
+   "topic": "book",
+   "keywords": "حجز|احجز|موعد|جلسة",
+   "answer": "تقدر تحجز من صفحة «الحجز»: اختار الخدمة (تدريب شخصي، سبا، مساج، حجامة) والمدرب والوقت المتاح، وهتاخد كود حجز. الحجز بيتأكد فورًا لو الوقت متاح."
+  },
+  {
+   "topic": "beginner",
+   "keywords": "مبتدئ|ابدا|أبدأ|بداية",
+   "answer": "كبداية: 3 أيام في الأسبوع، تمرين كامل للجسم، 6–8 تمارين، وزن خفيف وتركيز على الحركة الصح. أول أسبوعين هدفك تتعود مش ترفع تقيل."
+  }
+ ]
+}

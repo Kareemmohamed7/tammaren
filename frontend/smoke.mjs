@@ -1,0 +1,15 @@
+import puppeteer from 'puppeteer-core';
+const url = 'file:///downloads/smartgym/frontend/dist/index.html';
+const browser = await puppeteer.launch({ executablePath: '/usr/bin/google-chrome', headless: 'new', args: ['--no-sandbox','--allow-file-access-from-files','--autoplay-policy=no-user-gesture-required'] });
+const page = await browser.newPage();
+await page.setViewport({ width: 1440, height: 900 });
+const errors = [];
+page.on('console', m => { if (m.type() === 'error') errors.push(m.text()); });
+page.on('pageerror', e => errors.push('PAGEERROR: ' + e.message));
+await page.goto(url, { waitUntil: 'load' });
+await new Promise(r => setTimeout(r, 800));
+await page.screenshot({ path: '/downloads/shots/01-login.png' });
+console.log('login rendered, title:', await page.title());
+console.log('buttons:', await page.$$eval('.chip', els => els.map(e => e.textContent)));
+await browser.close();
+console.log('ERRORS:', errors);

@@ -1,0 +1,24 @@
+/* ===== هوية تمرّن — كل الألوان والمقاسات هنا ===== */
+:root{
+  --bg:#070B10;
+  --bg2:#0B1117;
+  --card:#111A23;
+  --card2:#16212C;
+  --line:rgba(255,255,255,.075);
+  --line2:rgba(255,255,255,.13);
+  --text:#EDF3F8;
+  --muted:#8CA0AE;
+  --muted2:#6C7F8C;
+  --brand:#C8F751;
+  --brand-dim:rgba(200,247,81,.12);
+  --brand-ink:#0A1004;
+  --teal:#38D6C0;
+  --violet:#9B8CFF;
+  --gold:#E7B45A;
+  --danger:#FF6B6B;
+  --ok:#4ADE80;
+  --r:20px;
+  --r-sm:13px;
+  --shadow:0 24px 60px -30px rgba(0,0,0,.95);
+  --side:266px;
+}

@@ -1,0 +1,10 @@
+node_modules/
+backend/**/bin/
+backend/**/obj/
+**/bin/Debug/
+**/obj/
+*.db
+*.db-shm
+*.db-wal
+.vs/
+.DS_Store
