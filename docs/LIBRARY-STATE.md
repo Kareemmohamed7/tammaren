@@ -73,3 +73,16 @@ jump-rope, elliptical, swim-laps, shadow-box, battle-rope, cycling-outdoor, rowi
 football-drill, basketball-drill, swim-technique, boxing-bag, kettlebell-sport, hamstring-stretch,
 hip-flexor-stretch, shoulder-mobility, cat-cow, neck-mobility, ankle-mobility, worlds-greatest.
 The ~35 non-risk exercises still need the same by-eye pass before wiring.
+
+## SHIPPED (13:21 EET, commit 906dc14, live on tammaren.vercel.app)
+- Library = 23 local clips + 38 youtube-nocookie embeds = 61 entries, all gated on a resolving video
+  (`src/data/exercises/videos.js` + the filter in `src/data/exercises/index.js`).
+- `VideoPlayer` in `src/ui/components.jsx` renders an iframe when `embed` is passed; `Exercise.jsx`
+  passes `e.embedUrl`. Playback verified in the browser (jump rope, 0:03/5:07).
+- Last measured live counts BEFORE the machines/calisthenics fill: machines 4, free 10, calisthenics 5,
+  cardio 7, sports 8, mobility 8. After the fill (14 embeds added, 6 mismatched replaced, cat-cow dropped)
+  the expected counts are: machines 11, free 10, calisthenics 12, cardio 7, sports 8, mobility 7.
+  NOT re-measured yet.
+- Next run: re-measure the six counts on the live site, spot-check 2-3 new embeds play, take two section
+  screenshots, then report the final counts and the dropped names (cat-cow, plus the first picks for
+  basketball, battle ropes, cycling, jump rope, world's greatest stretch, kettlebell sport).
