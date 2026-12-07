@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { useTheme } from '../../ui/theme.js';
 import Shell from '../../ui/shell.jsx';
-import { api, API_MODE } from '../../api/index.js';
+import { api, apiMode } from '../../api/index.js';
 import { Btn, Card, CardHead, Tag, Toast, useToast } from '../../ui/components.jsx';
 import { BRAND, CONFIG } from '../../core/config.js';
 
@@ -25,7 +25,7 @@ export default function Settings({ user, onLogout }) {
           <Card>
             <CardHead title="التطبيق" />
             <div className="row between"><span className="small">اسم المشروع</span><Tag tone="brand">{BRAND.name} · {BRAND.nameLatin}</Tag></div>
-            <div className="row between mt8"><span className="small">طبقة البيانات</span><Tag>{API_MODE === 'http' ? 'API حقيقي' : 'وضع تجريبي (mock)'}</Tag></div>
+            <div className="row between mt8"><span className="small">طبقة البيانات</span><Tag>{apiMode() === 'http' ? 'API حقيقي' : 'وضع تجريبي (mock)'}</Tag></div>
             <div className="row between mt8">
               <span className="small">المظهر</span>
               <span className="row" style={{ gap: 10, alignItems: 'center' }}>

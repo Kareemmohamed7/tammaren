@@ -102,7 +102,7 @@ export class MockAdapter {
 
   async listExercises() { await wait(0); return EXERCISES; }
 
-  async listTrainers() { await wait(0); return TRAINERS; }
+  async listTrainers() { await wait(0); return this.data.trainers.filter((t) => t.active !== false); }
 
   async listServices() { await wait(0); return SERVICES; }
 
@@ -283,6 +283,78 @@ export class MockAdapter {
     this.requireRole(['admin', 'owner']);
     const data = this.data;
     return data.trainers.map((t) => ({ ...t, membersCount: data.members.filter((m) => m.trainerId === t.id).length }));
+  }
+
+  async addTrainer(payload) {
+    this.requireRole(['admin', 'owner']);
+    await wait(120);
+    const name = String(payload?.name || '').trim();
+    const specialty = String(payload?.specialty || '').trim();
+    const phone = String(payload?.phone || '').replace(/\D/g, '');
+    const services = Array.isArray(payload?.services) && payload.services.length ? payload.services : ['training'];
+    const errors = [];
+    if (name.length < 3) errors.push('اسم المدرب مطلوب (٣ حروف على الأقل)');
+    if (!specialty) errors.push('التخصص مطلوب');
+    if (phone.length < 10) errors.push('رقم الموبايل مطلوب ويكون أرقام صحيحة (مثال: 01012345678)');
+    if (errors.length) {
+      const err = new Error(errors[0]);
+      err.code = 'validation';
+      err.errors = errors;
+      throw err;
+    }
+    const data = this.data;
+    const days = ['السبت', 'الأحد', 'الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة'];
+    const trainer = {
+      id: 't' + Date.now(),
+      name,
+      title: specialty,
+      specialty,
+      phone,
+      bio: String(payload?.bio || '').trim() || 'مدرب جديد في فريق تمرّن.',
+      image: String(payload?.image || '').trim() || 'img/trainer-1.jpg',
+      years: 0,
+      rating: 5,
+      sessions: 0,
+      price: Number(payload?.price) > 0 ? Number(payload.price) : 250,
+      certs: [],
+      services,
+      active: true,
+      availability: days.map((day) => ({ day, slots: ['10:00', '12:00', '14:00', '16:00', '18:00', '20:00'] }))
+    };
+    data.trainers.push(trainer);
+    this.save(data);
+    return trainer;
+  }
+
+  async deleteTrainer(id) {
+    this.requireRole(['admin', 'owner']);
+    await wait(120);
+    const data = this.data;
+    const trainer = data.trainers.find((t) => t.id === id);
+    if (!trainer) throw new Error('المدرب غير موجود بالفعل');
+    const today = new Date().toISOString().slice(0, 10);
+    const upcoming = data.bookings.filter((b) => b.trainerId === id && b.status !== 'cancelled' && String(b.date) >= today);
+    if (upcoming.length) {
+      const err = new Error('مش ممكن نحذف ' + trainer.name + ': عنده ' + upcoming.length + ' حجز قادم. تقدر توقفه مؤقتًا بدل الحذف عشان تاريخه يفضل محفوظ.');
+      err.code = 'has_upcoming';
+      err.upcoming = upcoming.length;
+      throw err;
+    }
+    data.trainers = data.trainers.filter((t) => t.id !== id);
+    data.members.forEach((m) => { if (m.trainerId === id) m.trainerId = null; });
+    this.save(data);
+    return { deleted: true };
+  }
+
+  async deactivateTrainer(id) {
+    this.requireRole(['admin', 'owner']);
+    await wait(120);
+    const data = this.data;
+    const trainer = data.trainers.find((t) => t.id === id);
+    if (!trainer) throw new Error('المدرب غير موجود بالفعل');
+    trainer.active = false;
+    this.save(data);
+    return { deactivated: true, id };
   }
 
   // ---------- assistant ----------

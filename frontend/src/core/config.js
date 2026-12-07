@@ -1,7 +1,7 @@
 const raw = (typeof window !== 'undefined' && window.SMARTGYM_CONFIG) || {};
 export const CONFIG = {
-  apiMode: raw.apiMode === 'http' ? 'http' : 'mock',
-  apiBaseUrl: raw.apiBaseUrl || '',
+  apiMode: ['http', 'mock', 'auto'].includes(raw.apiMode) ? raw.apiMode : 'auto',
+  apiBaseUrl: raw.apiBaseUrl || 'http://localhost:5080',
   brand: raw.brand || {}
 };
 export const BRAND = {

@@ -1,0 +1,22 @@
+import puppeteer from 'puppeteer-core';
+const URL = 'file:///downloads/smartgym/frontend/dist/index.html';
+const B = await puppeteer.launch({ executablePath: '/usr/bin/google-chrome', headless: 'new', args: ['--no-sandbox', '--allow-file-access-from-files'] });
+const p = await B.newPage();
+const reqs = [];
+p.on('request', r => { if (r.url().includes('localhost:5080')) reqs.push(r.url().replace('http://localhost:5080', '')); });
+const errs = [];
+p.on('pageerror', e => errs.push(e.message));
+const w = (ms = 700) => new Promise(r => setTimeout(r, ms));
+await p.goto(URL, { waitUntil: 'networkidle2' }); await w(400);
+await p.evaluate(() => localStorage.clear());
+await p.goto(URL, { waitUntil: 'networkidle2' }); await w(2200);
+await p.evaluate(() => [...document.querySelectorAll('.chip')].find(x => x.textContent.includes('عضو'))?.click());
+await w(1800);
+await p.evaluate(() => location.hash = '#/settings'); await w(900);
+const tag = await p.evaluate(() => {
+  const row = [...document.querySelectorAll('.row')].find(r => r.textContent.includes('طبقة البيانات'));
+  return row ? row.textContent.replace(/\s+/g, ' ').trim() : null;
+});
+const h1 = await p.evaluate(() => document.querySelector('h1')?.textContent || null);
+console.log(JSON.stringify({ h1, dataLayer: tag, apiCalls: reqs.slice(0, 4), apiCallCount: reqs.length, errs }, null, 1));
+await B.close();

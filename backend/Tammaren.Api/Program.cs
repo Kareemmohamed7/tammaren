@@ -62,6 +62,8 @@ int? ClaimInt(ClaimsPrincipal p, string type)
 string Role(ClaimsPrincipal p) => p.FindFirst(ClaimTypes.Role)?.Value ?? "";
 
 /* ---------------- auth ---------------- */
+app.MapGet("/api/health", () => Results.Ok(new { ok = true, service = "tammaren", time = DateTime.UtcNow })).AllowAnonymous();
+
 app.MapPost("/api/auth/login", async (LoginDto dto, AppDb db, IPasswordHasher<User> hasher) =>
 {
     var user = await db.Users.FirstOrDefaultAsync(u => u.Email.ToLower() == dto.Email.ToLower().Trim());
@@ -88,10 +90,10 @@ app.MapPost("/api/auth/logout", () => Results.NoContent()).RequireAuthorization(
 
 app.MapGet("/api/auth/demo-accounts", () => Results.Ok(new[]
 {
-    new { role = "member", email = "member@tammaren.app", label = "عضو" },
-    new { role = "trainer", email = "trainer@tammaren.app", label = "مدرب" },
-    new { role = "owner", email = "owner@tammaren.app", label = "صاحب الجيم" },
-    new { role = "admin", email = "admin@tammaren.app", label = "مدير النظام" }
+    new { role = "member", email = "member@smartgym.app", label = "عضو" },
+    new { role = "trainer", email = "t1@smartgym.app", label = "مدرب" },
+    new { role = "owner", email = "owner@smartgym.app", label = "صاحب الجيم" },
+    new { role = "admin", email = "admin@smartgym.app", label = "مدير النظام" }
 }));
 
 /* ---------------- member ---------------- */
@@ -320,6 +322,60 @@ app.MapGet("/api/admin/trainers", async (AppDb db) =>
     return Results.Ok(trainers.Select(t => new { id = t.Id, name = t.Name, specialty = t.Specialty, years = t.Years, rating = t.Rating, price = t.Price, membersCount = members.Count(m => m.TrainerId == t.Id) }));
 }).RequireAuthorization();
 
+app.MapPost("/api/admin/trainers", async (TrainerDto dto, AppDb db) =>
+{
+    var errors = new List<string>();
+    var name = (dto.Name ?? "").Trim();
+    var specialty = (dto.Specialty ?? "").Trim();
+    var phone = new string((dto.Phone ?? "").Where(char.IsDigit).ToArray());
+    var services = (dto.Services ?? new List<string>()).Where(s => !string.IsNullOrWhiteSpace(s)).Distinct().ToList();
+    if (services.Count == 0) services.Add("training");
+    if (name.Length < 3) errors.Add("اسم المدرب مطلوب (٣ حروف على الأقل)");
+    if (specialty.Length == 0) errors.Add("التخصص مطلوب");
+    if (phone.Length < 10) errors.Add("رقم الموبايل مطلوب ويكون أرقام صحيحة (مثال: 01012345678)");
+    if (errors.Count > 0) return Results.BadRequest(new { message = errors[0], errors });
+
+    var days = new[] { "السبت", "الأحد", "الاثنين", "الثلاثاء", "الأربعاء", "الخميس", "الجمعة" };
+    var availability = days.Select(d => new { day = d, slots = new[] { "10:00", "12:00", "14:00", "16:00", "18:00", "20:00" } });
+    var trainer = new Trainer
+    {
+        Name = name,
+        Title = specialty,
+        Specialty = specialty,
+        Bio = string.IsNullOrWhiteSpace(dto.Bio) ? "مدرب جديد في فريق تمرّن." : dto.Bio!.Trim(),
+        Image = string.IsNullOrWhiteSpace(dto.Image) ? "img/trainer-1.jpg" : dto.Image!.Trim(),
+        Years = 0,
+        Rating = 5,
+        Price = dto.Price is > 0 ? dto.Price!.Value : 250,
+        AvailabilityJson = JsonSerializer.Serialize(availability)
+    };
+    db.Trainers.Add(trainer);
+    await db.SaveChangesAsync();
+    return Results.Ok(new { id = trainer.Id, name = trainer.Name, title = trainer.Title, specialty = trainer.Specialty, phone, services, years = 0, rating = 5.0, price = trainer.Price, membersCount = 0, active = true });
+}).RequireAuthorization("Admin", "Owner");
+
+app.MapDelete("/api/admin/trainers/{id:int}", async (int id, AppDb db) =>
+{
+    var trainer = await db.Trainers.FirstOrDefaultAsync(t => t.Id == id);
+    if (trainer == null) return Results.NotFound(new { message = "المدرب غير موجود بالفعل" });
+    var today = DateTime.UtcNow.Date;
+    var upcoming = await db.Bookings.CountAsync(b => b.TrainerId == id && b.Status != "cancelled" && b.Date >= today);
+    if (upcoming > 0)
+        return Results.BadRequest(new { code = "has_upcoming", upcoming, message = "مش ممكن نحذف " + trainer.Name + ": عنده " + upcoming + " حجز قادم. تقدر توقفه مؤقتًا بدل الحذف عشان تاريخه يفضل محفوظ." });
+    db.Trainers.Remove(trainer);
+    await db.SaveChangesAsync();
+    return Results.Ok(new { deleted = true });
+}).RequireAuthorization("Admin", "Owner");
+
+app.MapPost("/api/admin/trainers/{id:int}/deactivate", async (int id, AppDb db) =>
+{
+    var trainer = await db.Trainers.FirstOrDefaultAsync(t => t.Id == id);
+    if (trainer == null) return Results.NotFound(new { message = "المدرب غير موجود بالفعل" });
+    trainer.Title = (trainer.Title ?? "") + " (موقوف)";
+    await db.SaveChangesAsync();
+    return Results.Ok(new { deactivated = true, id });
+}).RequireAuthorization("Admin", "Owner");
+
 app.MapGet("/api/subscriptions", async (AppDb db) =>
 {
     var subs = await db.Subscriptions.ToListAsync();
@@ -402,3 +458,4 @@ record ReviewDto(int MemberId, string Text);
 record RenewDto(int MemberId, string Plan);
 record CheckInDto(int MemberId);
 record AskDto(string Question);
+record TrainerDto(string? Name, string? Specialty, string? Phone, string? Bio, string? Image, double? Price, List<string>? Services);

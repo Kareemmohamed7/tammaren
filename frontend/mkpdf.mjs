@@ -1,0 +1,15 @@
+import puppeteer from 'puppeteer-core';
+const URL = 'file:///downloads/smartgym/frontend/dist/index.html';
+const B = await puppeteer.launch({ executablePath: '/usr/bin/google-chrome', headless: 'new', args: ['--no-sandbox', '--allow-file-access-from-files'] });
+const p = await B.newPage();
+const w = (ms = 600) => new Promise(r => setTimeout(r, ms));
+await p.goto(URL, { waitUntil: 'networkidle2' }); await w(300);
+await p.evaluate(() => localStorage.clear());
+await p.goto(URL, { waitUntil: 'networkidle2' }); await w(700);
+await p.evaluate(() => [...document.querySelectorAll('.chip')].find(x => x.textContent.includes('عضو'))?.click());
+await w(1200);
+await p.evaluate(() => location.hash = '#/export'); await w(1200);
+await p.emulateMediaType('print');
+await p.pdf({ path: '/downloads/tammaren-plan.pdf', format: 'A4', printBackground: true, margin: { top: '12mm', bottom: '12mm', left: '10mm', right: '10mm' } });
+console.log('pdf written');
+await B.close();

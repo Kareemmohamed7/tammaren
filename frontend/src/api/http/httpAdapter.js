@@ -66,6 +66,9 @@ export class HttpAdapter {
   async listAttendance() { return this.request('GET', '/api/attendance'); }
   async checkIn(memberId) { return this.request('POST', '/api/attendance', { memberId }); }
   async listTrainersAdmin() { return this.request('GET', '/api/admin/trainers'); }
+  async addTrainer(payload) { return this.request('POST', '/api/admin/trainers', payload); }
+  async deleteTrainer(id) { return this.request('DELETE', '/api/admin/trainers/' + id); }
+  async deactivateTrainer(id) { return this.request('POST', '/api/admin/trainers/' + id + '/deactivate'); }
 
   async askAssistant(question, context) { return this.request('POST', '/api/assistant/ask', { question, context }); }
   async notifications() { return this.request('GET', '/api/me/notifications'); }

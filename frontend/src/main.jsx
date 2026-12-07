@@ -5,6 +5,10 @@ import './styles/app.css';
 import './styles/themes.css';
 import { initTheme } from './ui/theme.js';
 import App from './app.jsx';
+import { resolveApi } from './api/index.js';
 
 initTheme();
-createRoot(document.getElementById('root')).render(<App />);
+
+resolveApi().finally(() => {
+  createRoot(document.getElementById('root')).render(<App />);
+});
