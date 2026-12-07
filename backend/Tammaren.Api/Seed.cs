@@ -13,8 +13,8 @@ public static class Seed
         var hasher = new PasswordHasher<User>();
         string H(string pw) => hasher.HashPassword(new User(), pw);
 
-        var admin = new User { FullName = "مدير النظام", Email = "admin@tammaren.app", Phone = "01000000001", Role = "Admin" };
-        var owner = new User { FullName = "صاحب الجيم", Email = "owner@tammaren.app", Phone = "01000000002", Role = "Owner" };
+        var admin = new User { FullName = "مدير النظام", Email = "admin@smartgym.app", Phone = "01000000001", Role = "Admin" };
+        var owner = new User { FullName = "صاحب الجيم", Email = "owner@smartgym.app", Phone = "01000000002", Role = "Owner" };
         admin.PasswordHash = H("123456"); owner.PasswordHash = H("123456");
         db.Users.AddRange(admin, owner);
         await db.SaveChangesAsync();
@@ -27,7 +27,7 @@ public static class Seed
         foreach (var t in seed.GetProperty("trainers").EnumerateArray())
         {
             trainerIndex++;
-            var u = new User { FullName = t.GetProperty("name").GetString()!, Email = trainerIndex == 1 ? "trainer@tammaren.app" : $"trainer{trainerIndex}@tammaren.app", Role = "Trainer" };
+            var u = new User { FullName = t.GetProperty("name").GetString()!, Email = $"t{trainerIndex}@smartgym.app", Role = "Trainer" };
             u.PasswordHash = H("123456");
             db.Users.Add(u);
             await db.SaveChangesAsync();
@@ -51,7 +51,7 @@ public static class Seed
         }
 
         // member (demo)
-        var mu = new User { FullName = "كريم محمد", Email = "member@tammaren.app", Phone = "01068642659", Role = "Member" };
+        var mu = new User { FullName = "كريم محمد", Email = "member@smartgym.app", Phone = "01068642659", Role = "Member" };
         mu.PasswordHash = H("123456");
         db.Users.Add(mu);
         await db.SaveChangesAsync();
@@ -75,7 +75,7 @@ public static class Seed
         var trainers = await db.Trainers.OrderBy(t => t.Id).ToListAsync();
         for (var i = 0; i < names.Length; i++)
         {
-            var u = new User { FullName = names[i], Email = $"m{i + 2}@tammaren.app", Phone = "011100000" + i, Role = "Member" };
+            var u = new User { FullName = names[i], Email = $"m{i + 2}@smartgym.app", Phone = "011100000" + i, Role = "Member" };
             u.PasswordHash = H("123456");
             db.Users.Add(u);
             await db.SaveChangesAsync();
