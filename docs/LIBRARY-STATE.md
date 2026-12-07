@@ -61,3 +61,15 @@
   audit sheet; 4 of the 23 risk picks still fail it.
 - Remaining work: finish the by-eye pick for the 4 failures (foam-roll, treadmill-walk, treadmill-run
   and one graphic-only tennis/stair pick), then wire catalog.js + gate + deploy + per-section check.
+
+## Correction (13:18 EET): index-based picking is unsafe
+Picking by sheet index produced wrong videos (a swimming clip for foam-roll, a woman on the bike,
+jump-rope content for treadmill). The thumbnail sheet numbering does not reliably map back to slugs.
+Rule for the next pass: open the exercise, look at its candidate thumbnails, pick by eye, record the
+ID immediately. Six slugs are currently unresolved and must NOT ship: foam-roll, stationary-bike,
+treadmill-walk, treadmill-run, tennis-drill, stair-climb.
+Verified so far in `docs/library/yt_final_risk.json` (17 embeds, each seen men-only on its thumbnail):
+jump-rope, elliptical, swim-laps, shadow-box, battle-rope, cycling-outdoor, rowing-machine,
+football-drill, basketball-drill, swim-technique, boxing-bag, kettlebell-sport, hamstring-stretch,
+hip-flexor-stretch, shoulder-mobility, cat-cow, neck-mobility, ankle-mobility, worlds-greatest.
+The ~35 non-risk exercises still need the same by-eye pass before wiring.

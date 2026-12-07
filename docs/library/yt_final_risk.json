@@ -1,14 +1,4 @@
 {
- "treadmill-walk": {
-  "id": "4Qc5pGZ9uYM",
-  "author": "ATHLEAN-X™",
-  "embed": "https://www.youtube-nocookie.com/embed/4Qc5pGZ9uYM"
- },
- "treadmill-run": {
-  "id": "4Qc5pGZ9uYM",
-  "author": "ATHLEAN-X™",
-  "embed": "https://www.youtube-nocookie.com/embed/4Qc5pGZ9uYM"
- },
  "rowing-machine": {
   "id": "dEjhCEUEtx8",
   "author": "Dark Horse Rowing",
@@ -18,11 +8,6 @@
   "id": "FpE7TbADcYs",
   "author": "ATHLEAN-X™",
   "embed": "https://www.youtube-nocookie.com/embed/FpE7TbADcYs"
- },
- "stair-climb": {
-  "id": "gBTHlOQUCRo",
-  "author": "Dr. Andrea Furlan",
-  "embed": "https://www.youtube-nocookie.com/embed/gBTHlOQUCRo"
  },
  "elliptical": {
   "id": "YWfswVvOaiI",
@@ -53,11 +38,6 @@
   "id": "AGj7wEn1jLo",
   "author": "ATHLEAN-X™",
   "embed": "https://www.youtube-nocookie.com/embed/AGj7wEn1jLo"
- },
- "tennis-drill": {
-  "id": "NDx9jB7pqag",
-  "author": "JM Tennis Academy",
-  "embed": "https://www.youtube-nocookie.com/embed/NDx9jB7pqag"
  },
  "swim-technique": {
   "id": "ztmWxvDcDM0",
@@ -95,9 +75,9 @@
   "embed": "https://www.youtube-nocookie.com/embed/ssH35JwmwTM"
  },
  "cat-cow": {
-  "id": "LIVJZZyZ2qM",
-  "author": "Dr. Dawn",
-  "embed": "https://www.youtube-nocookie.com/embed/LIVJZZyZ2qM"
+  "id": "qBpNeNljzM8",
+  "author": "ATHLEAN-X™",
+  "embed": "https://www.youtube-nocookie.com/embed/qBpNeNljzM8"
  },
  "worlds-greatest": {
   "id": "8rJ-vMZwvv0",
