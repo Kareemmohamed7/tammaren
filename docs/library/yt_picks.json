@@ -1,0 +1,362 @@
+{
+ "seated-row": {
+  "id": "UCXxvVItLoM",
+  "title": "Seated Cable Row",
+  "author": "Renaissance Periodization",
+  "ok": true
+ },
+ "pec-deck": {
+  "id": "3jYo5cMU3d4",
+  "title": "The Chest PEC DEC FLY | Exercise Form Guide",
+  "author": "Max Euceda",
+  "ok": true
+ },
+ "leg-curl": {
+  "id": "t9sTSr-JYSs",
+  "title": "Beginner's Guide: Seated Leg Curl",
+  "author": "SilverSneakers",
+  "ok": true
+ },
+ "smith-squat": {
+  "id": "AHnX-aimA4E",
+  "title": "How To: Smith Machine- Squat",
+  "author": "ScottHermanFitness",
+  "ok": true
+ },
+ "cable-crossover": {
+  "id": "JUDTGZh4rhg",
+  "title": "STOP F*cking Up Cable Flys (PROPER FORM!)",
+  "author": "ATHLEAN-X™",
+  "ok": true
+ },
+ "face-pull": {
+  "id": "ljgqer1ZpXg",
+  "title": "STOP F*cking Up Face Pulls (PROPER FORM!)",
+  "author": "ATHLEAN-X™",
+  "ok": true
+ },
+ "hack-squat": {
+  "id": "EdtaJRBqwes",
+  "title": "How to Perform Barbell Hack Squats - Big Quads Exercise",
+  "author": "Buff Dudes",
+  "ok": true
+ },
+ "lat-pulldown-close": {
+  "id": "8hzVLzu-RJk",
+  "title": "Close Grip Lat Pulldown Form | 6 Quick Tips",
+  "author": "nutritioneering",
+  "ok": true
+ },
+ "calf-machine": {
+  "id": "6O5hh1rBtx8",
+  "title": "How to PROPERLY Calf Raise (SEATED CALF RAISE TIPS)",
+  "author": "Colossus Fitness",
+  "ok": true
+ },
+ "assisted-dip": {
+  "id": "yN6Q1UI_xkE",
+  "title": "How To Do Dips For A Bigger Chest and Shoulders (Fix Mistakes!)",
+  "author": "Jeff Nippard",
+  "ok": true
+ },
+ "ab-coaster": {
+  "id": "fl9FSpCpvq0",
+  "title": "How To Ab Crunch Machine For A Six pack (How To Use The Ab Machine At The Gym)",
+  "author": "Colossus Fitness",
+  "ok": true
+ },
+ "db-bench": {
+  "id": "ZaDlbm8E8Tg",
+  "title": "Dumbbell Bench Press - OPEX Exercise Library",
+  "author": "OPEX Fitness",
+  "ok": true
+ },
+ "db-fly": {
+  "id": "QENKPHhQVi4",
+  "title": "How to Properly Do a DUMBBELL FLY | Mind Pump",
+  "author": "Mind Pump TV",
+  "ok": true
+ },
+ "db-shoulder-press": {
+  "id": "rO_iEImwHyo",
+  "title": "How to do the SEATED DUMBBELL SHOULDER PRESS! | 2 Minute Tutorial",
+  "author": "Max Euceda",
+  "ok": true
+ },
+ "db-lateral-raise": {
+  "id": "PzsMitRdI_8",
+  "title": "How to do the DUMBBELL LATERAL RAISE! | 2 Minute Tutorial",
+  "author": "Max Euceda",
+  "ok": true
+ },
+ "db-front-raise": {
+  "id": "-t7fuZ0KhDA",
+  "title": "How To: Dumbbell Front Raise",
+  "author": "ScottHermanFitness",
+  "ok": true
+ },
+ "db-curl": {
+  "id": "cBSD6mQIPQk",
+  "title": "Dumbbell Bicep Curl | Nuffield Health",
+  "author": "Nuffield Health",
+  "ok": true
+ },
+ "hammer-curl": {
+  "id": "BRVDS6HVR9Q",
+  "title": "How To Perform HAMMER CURLS | Biceps Exercise Tutorial",
+  "author": "Buff Dudes Workouts",
+  "ok": true
+ },
+ "skull-crusher": {
+  "id": "fYqswDVbJDg",
+  "title": "HOW TO: Overhead Triceps Extension (BEST EXERCISE FOR HUGE TRICEPS) || PERFECT FORM (POWERBOMB)",
+  "author": "ScottHermanFitness",
+  "ok": true
+ },
+ "romanian-deadlift": {
+  "id": "5zmlnbWb-g4",
+  "title": "Stop F*cking Up RDL's (PROPER FORM!)",
+  "author": "ATHLEAN-X™",
+  "ok": true
+ },
+ "barbell-row": {
+  "id": "FWJR5Ve8bnQ",
+  "title": "How to do the BENT-OVER BARBELL ROW! | 2 Minute Tutorial",
+  "author": "Max Euceda",
+  "ok": true
+ },
+ "db-row": {
+  "id": "gfUg6qWohTk",
+  "title": "STOP F*cking Up Dumbbell Rows (PROPER FORM!)",
+  "author": "ATHLEAN-X™",
+  "ok": true
+ },
+ "goblet-squat": {
+  "id": "Mu7aVOjEBdA",
+  "title": "How To: Goblet Squats",
+  "author": "Mobility Doc",
+  "ok": true
+ },
+ "bulgarian-split": {
+  "id": "hiLF_pF3EJM",
+  "title": "Stop F*cking Up Bulgarian Split Squats (PROPER FORM!)",
+  "author": "ATHLEAN-X™",
+  "ok": true
+ },
+ "kettlebell-swing": {
+  "id": "DqkYuWR4zRI",
+  "title": "HOW TO DO A KETTLEBELL SWING WITHOUT HURTING YOUR BACK!",
+  "author": "Dr. Dan's Plan",
+  "ok": true
+ },
+ "farmer-walk": {
+  "id": "IODxDxX7oi4",
+  "title": "The Perfect Push Up | Do it right!",
+  "author": "Calisthenicmovement",
+  "ok": true
+ },
+ "pull-up": {
+  "id": "vw5Xmu5CIew",
+  "title": "How to Perform Pull Ups - Proper Pull-Up Exercise Tutorial",
+  "author": "Buff Dudes",
+  "ok": true
+ },
+ "dips": {
+  "id": "vi1-BOcj3cQ",
+  "title": "Are You Doing Dips Properly? (AVOID MISTAKES!)",
+  "author": "ATHLEAN-X™",
+  "ok": true
+ },
+ "plank": {
+  "id": "6LqqeBtFn9M",
+  "title": "How to do the perfect PLANK: technique and common mistakes",
+  "author": "Get Exercise Confident",
+  "ok": true
+ },
+ "side-plank": {
+  "id": "NXr4Fw8q60o",
+  "title": "How to Do a Side Plank | Ab Workout",
+  "author": "Howcast",
+  "ok": true
+ },
+ "hanging-leg-raise": {
+  "id": "Pr1ieGZ5atk",
+  "title": "Hanging Leg Raise | HOW-TO",
+  "author": "ATHLEAN-X™",
+  "ok": true
+ },
+ "burpee-full": {
+  "id": "r6MBg8-FlD4",
+  "title": "How to Burpee | Watch all active muscles",
+  "author": "Muscle & Motion",
+  "ok": true
+ },
+ "mountain-climber": {
+  "id": "ZhiCSdOVJp0",
+  "title": "How to Do Mountain Climbers Properly - Great Core Exercise for Beginners",
+  "author": "Fit Father Project - Fitness For Busy Fathers",
+  "ok": true
+ },
+ "glute-bridge": {
+  "id": "PhTDzR0TpZs",
+  "title": "How to Do a Glute Bridge Exercise: A Guide from Physical Therapists",
+  "author": "Hinge Health",
+  "ok": true
+ },
+ "wall-sit": {
+  "id": "cWTZ8Am1Ee0",
+  "title": "How to Do a Wall Sit Exercise | 30 Seconds | MedBridge",
+  "author": "Medbridge",
+  "ok": true
+ },
+ "superman": {
+  "id": "LZoWdePF1NQ",
+  "title": "How To Do A SUPERMAN HOLD | Exercise Demonstration Video and Guide",
+  "author": "Live Lean TV Daily Exercises",
+  "ok": true
+ },
+ "treadmill-walk": {
+  "id": "x19d9ArkhDc",
+  "title": "How To Do The BACKWARD TREADMILL WALK | Exercise Demonstration Video and Guide",
+  "author": "Live Lean TV Daily Exercises",
+  "ok": true
+ },
+ "treadmill-run": {
+  "id": "K6I24WgiiPw",
+  "title": "How To Have Proper Runner's Form | The Right Way | Well+Good",
+  "author": "Well+Good",
+  "ok": true
+ },
+ "stationary-bike": {
+  "id": "fW-gDFOLaCk",
+  "title": "How To Properly Use The Upright Bike",
+  "author": "Live Lean TV Daily Exercises",
+  "ok": true
+ },
+ "rowing-machine": {
+  "id": "ZN0J6qKCIrI",
+  "title": "The Official 2026 Rowing Form Checklist (PERFECT STROKE!)",
+  "author": "Training Tall",
+  "ok": true
+ },
+ "jump-rope": {
+  "id": "vEJ7XbbAMAg",
+  "title": "JUMP ROPE LIKE A PRO IN 2 MINUTES l LEARN HOW TO SKIP",
+  "author": "Dayan Kole",
+  "ok": true
+ },
+ "stair-climb": {
+  "id": "g503tzMcG74",
+  "title": "The ONLY 3 Exercises You Need to Climb Stairs Easily (Ages 60+)",
+  "author": "Shrey Vazir - Physiotherapist",
+  "ok": true
+ },
+ "elliptical": {
+  "id": "RakIFxUmSpA",
+  "title": "How To Properly Use The Elliptical Machine",
+  "author": "Live Lean TV Daily Exercises",
+  "ok": true
+ },
+ "swim-laps": {
+  "id": "5HLW2AI1Ink",
+  "title": "Freestyle Swimming Technique | Stroke",
+  "author": "Speedo",
+  "ok": true
+ },
+ "shadow-box": {
+  "id": "J4j3AOVWuHE",
+  "title": "Quick Shadow Boxing Tutorial by Olympian",
+  "author": "Tony Jeffries",
+  "ok": true
+ },
+ "battle-rope": {
+  "id": "pQb2xIGioyQ",
+  "title": "Battle Ropes for Beginners (Use Battling Ropes like a Pro!)",
+  "author": "Criticalbench",
+  "ok": true
+ },
+ "football-drill": {
+  "id": "g9V6Rf6xPNg",
+  "title": "RB Drills w/ Christian McCaffrey to Improve Quickness and Footwork!",
+  "author": "Play Football",
+  "ok": true
+ },
+ "basketball-drill": {
+  "id": "oADaM2L1YLc",
+  "title": "This 5 Minute DRIBBLING WORKOUT Changes Your Game FOREVER 🤯",
+  "author": "ILoveBasketballTV",
+  "ok": true
+ },
+ "tennis-drill": {
+  "id": "mXy0jJl8Pnc",
+  "title": "How To Hit Forehand with Venus Williams",
+  "author": "Venus Williams",
+  "ok": true
+ },
+ "swim-technique": {
+  "id": "eO8W1pWRJ1E",
+  "title": "The Only Swim Drills Triathletes Actually Need",
+  "author": "Global Triathlon Network",
+  "ok": true
+ },
+ "cycling-outdoor": {
+  "id": "71NFCzhdNWk",
+  "title": "The Last Video On Pedalling Technique You'll Ever Need To Watch",
+  "author": "Global Cycling Network",
+  "ok": true
+ },
+ "boxing-bag": {
+  "id": "7EHSN5T-ZQE",
+  "title": "How to Punch the Heavy Bag for Beginners | Part 1",
+  "author": "Tony Jeffries",
+  "ok": true
+ },
+ "kettlebell-sport": {
+  "id": "ExGNbd3NmNI",
+  "title": "How to Kettlebell Sport Pendulum Swing — An extremely detailed step-by-step breakdown",
+  "author": "International Kettlebell University",
+  "ok": true
+ },
+ "hamstring-stretch": {
+  "id": "T_l0AyZywjU",
+  "title": "How to do a hamstring stretch | Bupa Health",
+  "author": "Bupa Health",
+  "ok": true
+ },
+ "hip-flexor-stretch": {
+  "id": "DXuStgWuJV8",
+  "title": "How to do a hip flexor stretch | Bupa Health",
+  "author": "Bupa Health",
+  "ok": true
+ },
+ "shoulder-mobility": {
+  "id": "_GoXq9H0hqg",
+  "title": "8 Exercises to Improve Shoulder Mobility",
+  "author": "Rehab Science",
+  "ok": true
+ },
+ "cat-cow": {
+  "id": "LIVJZZyZ2qM",
+  "title": "Cat - Cow Stretch",
+  "author": "Dr. Dawn",
+  "ok": true
+ },
+ "worlds-greatest": {
+  "id": "7FoLY0EgdqI",
+  "title": "The RIGHT Way To Foam Roll Your Quads | Physical Therapist Teaches Foam Rolling Technique",
+  "author": "Rehab and Revive",
+  "ok": true
+ },
+ "neck-mobility": {
+  "id": "9enAikPH_k8",
+  "title": "A 4 Minute Neck Drill That Will Change Your Life—Follow Along With Mark",
+  "author": "Mark Wildman",
+  "ok": true
+ },
+ "ankle-mobility": {
+  "id": "IikP_teeLkI",
+  "title": "Top 3 Ankle Mobility Exercises [Strong Ankles]",
+  "author": "Squat University",
+  "ok": true
+ }
+}

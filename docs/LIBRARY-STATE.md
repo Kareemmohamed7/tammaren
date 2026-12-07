@@ -35,3 +35,18 @@
 ## Also queued after the library
 - SQL Server: add Trainer.Phone, Trainer.ServicesJson, Trainer.IsActive + migration, so the
   laptop demo matches the live app (the API currently accepts but does not store phone/services).
+
+## YouTube embed pass (Dec 7, 13:16 EET)
+- Harvested 4 embeddable candidates per exercise via YouTube search + oEmbed verification
+  (200 + title = public and embeddable). All 60 exercises have candidates.
+- Files: `docs/library/yt_candidates.json`, `yt_picks.json` (best per exercise by channel
+  preference), `yt_order.json` (index -> slug/id for the thumbnail sheet),
+  `yt_alts.json` (second choices), `yt-thumbs.jpg` (all 60 first picks), `yt-alts.jpg`.
+- Thumbnail check for men-only FAILED on about 13 of the 60 first picks: the popular demo
+  channels returned by search are a mix of male and female presenters (mobility, stretching,
+  swimming, cardio, kettlebell sport, treadmill are the worst sections). Their second choices
+  are mostly no better.
+- So a YouTube embed cannot be accepted on oEmbed alone: the person on screen has to be
+  checked. Plan for the next pass: for each exercise, prefer channels that are male-presenter
+  only, check the thumbnail sheet, and drop any exercise with no clean male demo rather than
+  ship it. Sections at risk of falling under 6: cardio, mobility, sports.

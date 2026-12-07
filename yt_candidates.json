@@ -1,0 +1,1802 @@
+{
+ "seated-row": {
+  "query": "Seated Cable Row proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "vwHG9Jfu4sw",
+    "title": "How to do the SEATED CABLE ROW! | 2 Minute Tutorial",
+    "author": "Max Euceda",
+    "ok": true
+   },
+   {
+    "id": "lJoozxC0Rns",
+    "title": "How To Do A Seated Cable Row",
+    "author": "PureGym",
+    "ok": true
+   },
+   {
+    "id": "UCXxvVItLoM",
+    "title": "Seated Cable Row",
+    "author": "Renaissance Periodization",
+    "ok": true
+   },
+   {
+    "id": "xQNrFHEMhI4",
+    "title": "Seated Cable Row | Exercise Guide",
+    "author": "Bodybuilding.com",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "pec-deck": {
+  "query": "Pec Deck proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "3jYo5cMU3d4",
+    "title": "The Chest PEC DEC FLY | Exercise Form Guide",
+    "author": "Max Euceda",
+    "ok": true
+   },
+   {
+    "id": "H4mVGHaK2f4",
+    "title": "How to PERFECT The Pec Deck | (CHEST FLY MISTAKES & TIPS)",
+    "author": "Colossus Fitness",
+    "ok": true
+   },
+   {
+    "id": "eGjt4lk6g34",
+    "title": "How To Use The Chest Fly Machine",
+    "author": "PureGym",
+    "ok": true
+   },
+   {
+    "id": "Dbly77Jgbo8",
+    "title": "How to Seated Machine (Pec Deck) Chest Fly",
+    "author": "Physique Development",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "leg-curl": {
+  "query": "Leg Curl proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "t9sTSr-JYSs",
+    "title": "Beginner's Guide: Seated Leg Curl",
+    "author": "SilverSneakers",
+    "ok": true
+   },
+   {
+    "id": "MAbThtU8Sis",
+    "title": "Leg Curl/ Leg Curl Machine",
+    "author": "Vanderbilt University",
+    "ok": true
+   },
+   {
+    "id": "_3MMTVqwTOk",
+    "title": "Marcy Multi Gym Leg Curl Demonstration",
+    "author": "Legally Swole",
+    "ok": true
+   },
+   {
+    "id": "Dlazt593cuA",
+    "title": "A Simple Way to Build Stronger Hamstrings",
+    "author": "The FARM with Dr. Beau Beard",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "smith-squat": {
+  "query": "Smith Machine Squat proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "qPWXdq7idrI",
+    "title": "How to Use the Smith Machine",
+    "author": "LIVESTRONG",
+    "ok": true
+   },
+   {
+    "id": "ZhO7ZOgEzuI",
+    "title": "Planet Fitness Smith Machine (How to Squat, Deadlift, Hip Thrust, Bench Press and More!)",
+    "author": "KevTheTrainer",
+    "ok": true
+   },
+   {
+    "id": "-eO_VydErV0",
+    "title": "Feet Forward Smith Squat",
+    "author": "Renaissance Periodization",
+    "ok": true
+   },
+   {
+    "id": "AHnX-aimA4E",
+    "title": "How To: Smith Machine- Squat",
+    "author": "ScottHermanFitness",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "cable-crossover": {
+  "query": "Cable Crossover proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "JUDTGZh4rhg",
+    "title": "STOP F*cking Up Cable Flys (PROPER FORM!)",
+    "author": "ATHLEAN-X™",
+    "ok": true
+   },
+   {
+    "id": "EsXgqAxVKbA",
+    "title": "How To Do The Cable Crossover - BPI Sports",
+    "author": "BPI Sports",
+    "ok": true
+   },
+   {
+    "id": "taI4XduLpTk",
+    "title": "How to Do Cable Crossovers",
+    "author": "LIVESTRONG",
+    "ok": true
+   },
+   {
+    "id": "XY6JrX1wyxk",
+    "title": "How to do a Cable Crossover  | Proper Form & Technique | NASM",
+    "author": "National Academy of Sports Medicine (NASM)",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "face-pull": {
+  "query": "Face Pull proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "ljgqer1ZpXg",
+    "title": "STOP F*cking Up Face Pulls (PROPER FORM!)",
+    "author": "ATHLEAN-X™",
+    "ok": true
+   },
+   {
+    "id": "wnPX6Fwe-Fg",
+    "title": "Face Pull Technique 101 (Delt & Back Hypertrophy)",
+    "author": "JPS Health & Fitness",
+    "ok": true
+   },
+   {
+    "id": "0Po47vvj9g4",
+    "title": "How To Do Cable Face Pulls",
+    "author": "PureGym",
+    "ok": true
+   },
+   {
+    "id": "eTCBSFlCJ_s",
+    "title": "How to do a Face Pull | Proper Form & Technique | NASM",
+    "author": "National Academy of Sports Medicine (NASM)",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "hack-squat": {
+  "query": "Hack Squat proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "0tn5K9NlCfo",
+    "title": "Hack Squat | Exercise Guide",
+    "author": "Bodybuilding.com",
+    "ok": true
+   },
+   {
+    "id": "EdtaJRBqwes",
+    "title": "How to Perform Barbell Hack Squats - Big Quads Exercise",
+    "author": "Buff Dudes",
+    "ok": true
+   },
+   {
+    "id": "rYgNArpwE7E",
+    "title": "Hack Squat",
+    "author": "Renaissance Periodization",
+    "ok": true
+   },
+   {
+    "id": "17ERuSNFNsM",
+    "title": "Transform Your Legs: The Best Hack Squat Tutorial",
+    "author": "JONNI SHREVE",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "lat-pulldown-close": {
+  "query": "Close-Grip Lat Pulldown proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "8hzVLzu-RJk",
+    "title": "Close Grip Lat Pulldown Form | 6 Quick Tips",
+    "author": "nutritioneering",
+    "ok": true
+   },
+   {
+    "id": "mUoo2l-p8Hw",
+    "title": "Close Grip Lat Pulldown | Proper Technique + Form Tips",
+    "author": "Vivian Ngo",
+    "ok": true
+   },
+   {
+    "id": "IjoFCmLX7z0",
+    "title": "How To Do A Close Grip Lat Pulldown",
+    "author": "PureGym",
+    "ok": true
+   },
+   {
+    "id": "0rzMziYkK7k",
+    "title": "Close Grip Lat Pulldown - Exercise Tutorial",
+    "author": "James Harrison",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "calf-machine": {
+  "query": "Machine Calf Raise proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "30ygzcJw4v4",
+    "title": "How To Use: Standing Calf Raise Machine  - AF ASHFIELD",
+    "author": "Anytime Fitness Ashfield",
+    "ok": true
+   },
+   {
+    "id": "ffCkIkBODC4",
+    "title": "NEW Planet Fitness Standing Calf Raise Machine (HOW TO USE!)",
+    "author": "KevTheTrainer",
+    "ok": true
+   },
+   {
+    "id": "dhRz1Ns60Zg",
+    "title": "How To Do Calf Raises On The Leg Press",
+    "author": "PureGym",
+    "ok": true
+   },
+   {
+    "id": "6O5hh1rBtx8",
+    "title": "How to PROPERLY Calf Raise (SEATED CALF RAISE TIPS)",
+    "author": "Colossus Fitness",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "assisted-dip": {
+  "query": "Assisted Dip proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "P9CkuhCc0TE",
+    "title": "Master the Assisted Dip Machine: Here's Why You Need It!",
+    "author": "JM Fit Meals",
+    "ok": true
+   },
+   {
+    "id": "kbmVlw-i0Vs",
+    "title": "Exercise Tutorial: Assisted Dips",
+    "author": "Travis Tarrant",
+    "ok": true
+   },
+   {
+    "id": "yZ83t4mrPrI",
+    "title": "Assisted Dip",
+    "author": "Renaissance Periodization",
+    "ok": true
+   },
+   {
+    "id": "yN6Q1UI_xkE",
+    "title": "How To Do Dips For A Bigger Chest and Shoulders (Fix Mistakes!)",
+    "author": "Jeff Nippard",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "ab-coaster": {
+  "query": "Ab Machine proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "fl9FSpCpvq0",
+    "title": "How To Ab Crunch Machine For A Six pack (How To Use The Ab Machine At The Gym)",
+    "author": "Colossus Fitness",
+    "ok": true
+   },
+   {
+    "id": "I5OUhko12pk",
+    "title": "Abdominal and Lower Back Machine",
+    "author": "SIU Rec Center",
+    "ok": true
+   },
+   {
+    "id": "Lzxf2AVIEAY",
+    "title": "MERACH Ab Machine Review – Full Workout + Is It Actually Worth It?",
+    "author": "Adrian Reviews It",
+    "ok": true
+   },
+   {
+    "id": "3qjoXDTuyOE",
+    "title": "Cable Crunch - Abs / Core Exercise - Bodybuilding.com",
+    "author": "Bodybuilding.com",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "db-bench": {
+  "query": "Dumbbell Bench Press proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "ZaDlbm8E8Tg",
+    "title": "Dumbbell Bench Press - OPEX Exercise Library",
+    "author": "OPEX Fitness",
+    "ok": true
+   },
+   {
+    "id": "O7ECGhZj_Hc",
+    "title": "How to do flat dumbbell bench press",
+    "author": "Jay ",
+    "ok": true
+   },
+   {
+    "id": "5Y3VZsLb1Ys",
+    "title": "How To Do Dumbbell Bench Press Correctly",
+    "author": "Jack Hanrahan Fitness ",
+    "ok": true
+   },
+   {
+    "id": "U2wKgoUAEMo",
+    "title": "Dumbbell Bench Press - Modern Woman's Guide to Strength Training",
+    "author": "Girls Gone Strong | Women's Health & Fitness",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "db-fly": {
+  "query": "Dumbbell Fly proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "QENKPHhQVi4",
+    "title": "How to Properly Do a DUMBBELL FLY | Mind Pump",
+    "author": "Mind Pump TV",
+    "ok": true
+   },
+   {
+    "id": "Z2plyYaToHQ",
+    "title": "How To Properly Do Dumbbell Floor Flys  (No More Shoulder Pain)",
+    "author": "Coach Nick Fitness",
+    "ok": true
+   },
+   {
+    "id": "Nhvz9EzdJ4U",
+    "title": "How To Do A Dumbbell Chest Fly",
+    "author": "PureGym",
+    "ok": true
+   },
+   {
+    "id": "bgC53-J-6gA",
+    "title": "How To Do A Dumbbell Floor Fly",
+    "author": "PureGym",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "db-shoulder-press": {
+  "query": "Seated Dumbbell Press proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "rO_iEImwHyo",
+    "title": "How to do the SEATED DUMBBELL SHOULDER PRESS! | 2 Minute Tutorial",
+    "author": "Max Euceda",
+    "ok": true
+   },
+   {
+    "id": "vlFGTI5JzjI",
+    "title": "How To PROPERLY Dumbbell Shoulder Press (LEARN FAST)",
+    "author": "Colossus Fitness",
+    "ok": true
+   },
+   {
+    "id": "TsduLWuhlFM",
+    "title": "How To Do A Seated Shoulder Press",
+    "author": "PureGym",
+    "ok": true
+   },
+   {
+    "id": "0yBedNog6HQ",
+    "title": "Seated Dumbbell Chest Press | Dumbbell Exercises",
+    "author": "Dumbbell Exercises",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "db-lateral-raise": {
+  "query": "Dumbbell Lateral Raise proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "XPPfnSEATJA",
+    "title": "How to do a Dumbbell Lateral Raise",
+    "author": "National Academy of Sports Medicine (NASM)",
+    "ok": true
+   },
+   {
+    "id": "pgrWjBfaFe8",
+    "title": "How to PROPERLY Dumbbell Lateral Raise For Bigger Shoulders (FIX THIS!)",
+    "author": "Colossus Fitness",
+    "ok": true
+   },
+   {
+    "id": "PzsMitRdI_8",
+    "title": "How to do the DUMBBELL LATERAL RAISE! | 2 Minute Tutorial",
+    "author": "Max Euceda",
+    "ok": true
+   },
+   {
+    "id": "geenhiHju-o",
+    "title": "How to Do Lateral Raise",
+    "author": "LIVESTRONG",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "db-front-raise": {
+  "query": "Dumbbell Front Raise proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "-t7fuZ0KhDA",
+    "title": "How To: Dumbbell Front Raise",
+    "author": "ScottHermanFitness",
+    "ok": true
+   },
+   {
+    "id": "sOcYlBI85hc",
+    "title": "Dumbbell Front Raise - Shoulders Exercise",
+    "author": "MyTraining App",
+    "ok": true
+   },
+   {
+    "id": "zkP0MsTcIVU",
+    "title": "How To Do A Dumbbell Front Raise",
+    "author": "PureGym",
+    "ok": true
+   },
+   {
+    "id": "D-3JnFrFUOw",
+    "title": "How to Do Arm Raises",
+    "author": "LIVESTRONG",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "db-curl": {
+  "query": "Dumbbell Biceps Curl proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "cBSD6mQIPQk",
+    "title": "Dumbbell Bicep Curl | Nuffield Health",
+    "author": "Nuffield Health",
+    "ok": true
+   },
+   {
+    "id": "6DeLZ6cbgWQ",
+    "title": "How to Perform Standing Dumbbell Bicep Curls",
+    "author": "Chris McCarthy",
+    "ok": true
+   },
+   {
+    "id": "K2Bj2bi8jd8",
+    "title": "How to Do Bicep Curls for Seniors",
+    "author": "LIVESTRONG",
+    "ok": true
+   },
+   {
+    "id": "av7-8igSXTs",
+    "title": "How to Do Standing Dumbbell Curls",
+    "author": "LIVESTRONG",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "hammer-curl": {
+  "query": "Hammer Curl proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "BRVDS6HVR9Q",
+    "title": "How To Perform HAMMER CURLS | Biceps Exercise Tutorial",
+    "author": "Buff Dudes Workouts",
+    "ok": true
+   },
+   {
+    "id": "Hy5L3-QJETc",
+    "title": "How to PROPERLY Dumbbell Hammer Curl (FIX THIS NOW!)",
+    "author": "Colossus Fitness",
+    "ok": true
+   },
+   {
+    "id": "8XLxfXROrTo",
+    "title": "HOW TO: Dumbbell Hammer Curl (BICEPS PEAK BUILDER!) || PERFECT FORM",
+    "author": "ScottHermanFitness",
+    "ok": true
+   },
+   {
+    "id": "P5sXHLmXmBM",
+    "title": "Dumbbell Hammer Curls",
+    "author": "Nikkiey Stott",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "skull-crusher": {
+  "query": "Lying Triceps Extension proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "4re6CJ0XNF8",
+    "title": "How To Do The Lying Triceps Extension Exercise |  Jim Stoppani, Ph.D.",
+    "author": "Bodybuilding.com",
+    "ok": true
+   },
+   {
+    "id": "JGWZcp5qdwY",
+    "title": "Lying Tricep Extensions - Fitness Gym Training",
+    "author": "intosport",
+    "ok": true
+   },
+   {
+    "id": "tj81tVq3wLo",
+    "title": "How to Do Lying Triceps Extension (Skull Crusher) | Proper Form Tutorial",
+    "author": "FIT.nl",
+    "ok": true
+   },
+   {
+    "id": "fYqswDVbJDg",
+    "title": "HOW TO: Overhead Triceps Extension (BEST EXERCISE FOR HUGE TRICEPS) || PERFECT FORM (POWERBOMB)",
+    "author": "ScottHermanFitness",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "romanian-deadlift": {
+  "query": "Romanian Deadlift proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "5zmlnbWb-g4",
+    "title": "Stop F*cking Up RDL's (PROPER FORM!)",
+    "author": "ATHLEAN-X™",
+    "ok": true
+   },
+   {
+    "id": "3VXmecChYYM",
+    "title": "How to do the ROMANIAN DEADLIFT! | 2 Minute Tutorial",
+    "author": "Max Euceda",
+    "ok": true
+   },
+   {
+    "id": "_oyxCn2iSjU",
+    "title": "HOW TO DO ROMANIAN DEADLIFTS (RDLs): Build Beefy Hamstrings With Perfect Technique",
+    "author": "Jeff Nippard",
+    "ok": true
+   },
+   {
+    "id": "uhghy9pFIPY",
+    "title": "How To Perform PERFECT Romanian Deadlifts | RDLs (Everything You Need To Know)",
+    "author": "E3 Rehab",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "barbell-row": {
+  "query": "Barbell Bent-Over Row proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "qXrTDQG1oUQ",
+    "title": "Bent-Over Barbell Row | Proper Form for a Bigger Back",
+    "author": "Moorefitcoach",
+    "ok": true
+   },
+   {
+    "id": "FWJR5Ve8bnQ",
+    "title": "How to do the BENT-OVER BARBELL ROW! | 2 Minute Tutorial",
+    "author": "Max Euceda",
+    "ok": true
+   },
+   {
+    "id": "bm0_q9bR_HA",
+    "title": "How to do a Barbell Bent Over Row Pronated",
+    "author": "National Academy of Sports Medicine (NASM)",
+    "ok": true
+   },
+   {
+    "id": "rqTOAM8WoeM",
+    "title": "Barbell Bent Over Row Tutorial - Proper Form and Technique",
+    "author": "Runna",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "db-row": {
+  "query": "One-Arm Dumbbell Row proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "ZRSGpBUVcNw",
+    "title": "How To Do Single Arm Dumbbell Rows",
+    "author": "PureGym",
+    "ok": true
+   },
+   {
+    "id": "DMo3HJoawrU",
+    "title": "Single Arm Supported Dumbbell Row",
+    "author": "Renaissance Periodization",
+    "ok": true
+   },
+   {
+    "id": "gfUg6qWohTk",
+    "title": "STOP F*cking Up Dumbbell Rows (PROPER FORM!)",
+    "author": "ATHLEAN-X™",
+    "ok": true
+   },
+   {
+    "id": "dFzUjzfih7k",
+    "title": "How to do the SINGLE ARM DUMBBELL ROW! | 2 Minute Tutorial",
+    "author": "Max Euceda",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "goblet-squat": {
+  "query": "Goblet Squat proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "Mu7aVOjEBdA",
+    "title": "How To: Goblet Squats",
+    "author": "Mobility Doc",
+    "ok": true
+   },
+   {
+    "id": "meJSJEG_sT0",
+    "title": "Dumbbell Goblet Squat",
+    "author": "Testosterone Nation",
+    "ok": true
+   },
+   {
+    "id": "gCESNsDsbqk",
+    "title": "Goblet Squats: Proper Form & Technique",
+    "author": "BuiltLean®",
+    "ok": true
+   },
+   {
+    "id": "nfX7IFK9UNI",
+    "title": "How to do a Goblet Squat  | Proper Form & Technique | NASM",
+    "author": "National Academy of Sports Medicine (NASM)",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "bulgarian-split": {
+  "query": "Bulgarian Split Squat proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "vgn7bSXkgkA",
+    "title": "How to do a Bulgarian Split Squat / Proper Setup",
+    "author": "Denvyr | Tall Girl Nutritionist",
+    "ok": true
+   },
+   {
+    "id": "Fmjj7wFJWRE",
+    "title": "Bulgarian Split Squat with Dumbbells",
+    "author": "The Active Life",
+    "ok": true
+   },
+   {
+    "id": "SkNsa3eBwLA",
+    "title": "How to do the BULGARIAN SPLIT SQUAT! | 2 Minute Tutorial",
+    "author": "Max Euceda",
+    "ok": true
+   },
+   {
+    "id": "hiLF_pF3EJM",
+    "title": "Stop F*cking Up Bulgarian Split Squats (PROPER FORM!)",
+    "author": "ATHLEAN-X™",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "kettlebell-swing": {
+  "query": "Kettlebell Swing proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "DqkYuWR4zRI",
+    "title": "HOW TO DO A KETTLEBELL SWING WITHOUT HURTING YOUR BACK!",
+    "author": "Dr. Dan's Plan",
+    "ok": true
+   },
+   {
+    "id": "bDCeXbMJVNs",
+    "title": "How To Kettlebell Swing (in 3 minutes)",
+    "author": "Zack Henderson",
+    "ok": true
+   },
+   {
+    "id": "n7PWyZl9q-w",
+    "title": "How Kettlebell Swings Completely Change Your Body",
+    "author": "FitZip",
+    "ok": true
+   },
+   {
+    "id": "sSESeQAir2M",
+    "title": "How To Do A Kettlebell Swing | The Right Way | Well+Good",
+    "author": "Well+Good",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "farmer-walk": {
+  "query": "Push-Up proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "I9fsqKE5XHo",
+    "title": "Do Push-Ups with Proper Form!",
+    "author": "Upright Health",
+    "ok": true
+   },
+   {
+    "id": "IODxDxX7oi4",
+    "title": "The Perfect Push Up | Do it right!",
+    "author": "Calisthenicmovement",
+    "ok": true
+   },
+   {
+    "id": "0pkjOk0EiAk",
+    "title": "The Push-Up",
+    "author": "CrossFit",
+    "ok": true
+   },
+   {
+    "id": "5NPvv40gd3Q",
+    "title": "6: Push-ups against a wall",
+    "author": "Sunnybrook Hospital",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "pull-up": {
+  "query": "Pull-Up proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "Nc-JGSZZMAQ",
+    "title": "Dead Hang from Pull Up Bar - Exercise Demo",
+    "author": "Pike Fitness",
+    "ok": true
+   },
+   {
+    "id": "_wRGNuNYGbQ",
+    "title": "Pull Ups Demonstration For Beginners - Great Exercise For Wider Back (Correct Form) #pullups",
+    "author": "T.H.E. Fitness ",
+    "ok": true
+   },
+   {
+    "id": "vw5Xmu5CIew",
+    "title": "How to Perform Pull Ups - Proper Pull-Up Exercise Tutorial",
+    "author": "Buff Dudes",
+    "ok": true
+   },
+   {
+    "id": "RsFmUCt8-hY",
+    "title": "Bench Pull-ups - Exercise - Fitness Oefening - Fitsociety",
+    "author": "FITsociety",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "dips": {
+  "query": "Parallel Bar Dips proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "vi1-BOcj3cQ",
+    "title": "Are You Doing Dips Properly? (AVOID MISTAKES!)",
+    "author": "ATHLEAN-X™",
+    "ok": true
+   },
+   {
+    "id": "yN6Q1UI_xkE",
+    "title": "How To Do Dips For A Bigger Chest and Shoulders (Fix Mistakes!)",
+    "author": "Jeff Nippard",
+    "ok": true
+   },
+   {
+    "id": "2IUoEAzjZqY",
+    "title": "Straight VS Parallel Bar Dips | Which is best?",
+    "author": "FitnessFAQs",
+    "ok": true
+   },
+   {
+    "id": "qylxE9SzLeI",
+    "title": "Parallel Bars Dips",
+    "author": "Numidia Coaching",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "plank": {
+  "query": "Plank proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "6LqqeBtFn9M",
+    "title": "How to do the perfect PLANK: technique and common mistakes",
+    "author": "Get Exercise Confident",
+    "ok": true
+   },
+   {
+    "id": "pvIjsG5Svck",
+    "title": "Core Exercise: Plank",
+    "author": "Children's Hospital Colorado",
+    "ok": true
+   },
+   {
+    "id": "3QZlgJ40LfU",
+    "title": "Demonstration of a Forearm Plank",
+    "author": "Hospital for Special Surgery",
+    "ok": true
+   },
+   {
+    "id": "rerKy2AEHz4",
+    "title": "How to do a plank",
+    "author": "MassGeneralHospital",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "side-plank": {
+  "query": "Side Plank proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "NXr4Fw8q60o",
+    "title": "How to Do a Side Plank | Ab Workout",
+    "author": "Howcast",
+    "ok": true
+   },
+   {
+    "id": "N_s9em1xTqU",
+    "title": "Core Exercise: Side Plank",
+    "author": "Children's Hospital Colorado",
+    "ok": true
+   },
+   {
+    "id": "3QZlgJ40LfU",
+    "title": "Demonstration of a Forearm Plank",
+    "author": "Hospital for Special Surgery",
+    "ok": true
+   },
+   {
+    "id": "pvIjsG5Svck",
+    "title": "Core Exercise: Plank",
+    "author": "Children's Hospital Colorado",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "hanging-leg-raise": {
+  "query": "Hanging Leg Raise proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "Pr1ieGZ5atk",
+    "title": "Hanging Leg Raise | HOW-TO",
+    "author": "ATHLEAN-X™",
+    "ok": true
+   },
+   {
+    "id": "EYe6dc_i4L0",
+    "title": "HANGING LEG RAISE Progressions (Beginner to Advanced)",
+    "author": "Zack Henderson",
+    "ok": true
+   },
+   {
+    "id": "_jLskVdzS4o",
+    "title": "Hanging leg raise tutorial",
+    "author": "The Movement Collective ",
+    "ok": true
+   },
+   {
+    "id": "l7OroezzX9k",
+    "title": "Hanging Knee Raise Tutorial - Proper Form and Technique",
+    "author": "Runna",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "burpee-full": {
+  "query": "Burpee proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "r6MBg8-FlD4",
+    "title": "How to Burpee | Watch all active muscles",
+    "author": "Muscle & Motion",
+    "ok": true
+   },
+   {
+    "id": "auBLPXO8Fww",
+    "title": "The Burpee",
+    "author": "CrossFit",
+    "ok": true
+   },
+   {
+    "id": "NCqbpkoiyXE",
+    "title": "How To Burpee | Nuffield Health",
+    "author": "Nuffield Health",
+    "ok": true
+   },
+   {
+    "id": "qLBImHhCXSw",
+    "title": "How To Do A Burpee | The Right Way | Well+Good",
+    "author": "Well+Good",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "mountain-climber": {
+  "query": "Mountain Climber proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "ZhiCSdOVJp0",
+    "title": "How to Do Mountain Climbers Properly - Great Core Exercise for Beginners",
+    "author": "Fit Father Project - Fitness For Busy Fathers",
+    "ok": true
+   },
+   {
+    "id": "ruQ4ZwncXBg",
+    "title": "Marines Force Fitness-Mountain Climbers",
+    "author": "U.S. Forces Fitness",
+    "ok": true
+   },
+   {
+    "id": "CQk4MHY2_Tc",
+    "title": "Mountain Climber Tutorial - Proper Form and Technique",
+    "author": "Runna",
+    "ok": true
+   },
+   {
+    "id": "cnyTQDSE884",
+    "title": "How to Do Mountain Climbers | The Right Way | Well+Good",
+    "author": "Well+Good",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "glute-bridge": {
+  "query": "Glute Bridge proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "PhTDzR0TpZs",
+    "title": "How to Do a Glute Bridge Exercise: A Guide from Physical Therapists",
+    "author": "Hinge Health",
+    "ok": true
+   },
+   {
+    "id": "XLXGydU5DdU",
+    "title": "How to do a glute bridge | Bupa Health",
+    "author": "Bupa Health",
+    "ok": true
+   },
+   {
+    "id": "Xp33YgPZgns",
+    "title": "Best Hip Exercise - The Glute Bridge",
+    "author": "www.sportsinjuryclinic.net",
+    "ok": true
+   },
+   {
+    "id": "YRqoIM0u0PY",
+    "title": "Wellness Wednesday: The glutes exercise you need to know",
+    "author": "Mayo Clinic",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "wall-sit": {
+  "query": "Wall Sit proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "cWTZ8Am1Ee0",
+    "title": "How to Do a Wall Sit Exercise | 30 Seconds | MedBridge",
+    "author": "Medbridge",
+    "ok": true
+   },
+   {
+    "id": "w5FuvvzWaHM",
+    "title": "What 20 Wall Sits A Day Does to the Body (Surprising Results!)",
+    "author": "Dr. Mitch Rice",
+    "ok": true
+   },
+   {
+    "id": "Ip2ItgnpddE",
+    "title": "No Weights, No Gym: How Isometric Exercises Lower Blood Pressure",
+    "author": "DR Brian MD",
+    "ok": true
+   },
+   {
+    "id": "t6KeIiQAOkA",
+    "title": "Wall squats",
+    "author": "NHS Ayrshire & Arran",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "superman": {
+  "query": "Superman Hold proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "g0Kr9Wd3CeQ",
+    "title": "Superman Hold Exercise | Form, Tips & Common Mistakes",
+    "author": "FIT.nl",
+    "ok": true
+   },
+   {
+    "id": "J9zXkxUAfUA",
+    "title": "Core Exercise: Superman",
+    "author": "Children's Hospital Colorado",
+    "ok": true
+   },
+   {
+    "id": "LZoWdePF1NQ",
+    "title": "How To Do A SUPERMAN HOLD | Exercise Demonstration Video and Guide",
+    "author": "Live Lean TV Daily Exercises",
+    "ok": true
+   },
+   {
+    "id": "cZxtPxeR2H8",
+    "title": "Superman Exercise For The Back — (LOW BACK AND CORE EXERCISES)",
+    "author": "Fit Father Project - Fitness For Busy Fathers",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "treadmill-walk": {
+  "query": "Treadmill Walk proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "x19d9ArkhDc",
+    "title": "How To Do The BACKWARD TREADMILL WALK | Exercise Demonstration Video and Guide",
+    "author": "Live Lean TV Daily Exercises",
+    "ok": true
+   },
+   {
+    "id": "rMxxdKTlB18",
+    "title": "High INCLINE Treadmill WALKING: Most Effective Method for Fat Loss | Burn More Fat & Build Strength!",
+    "author": "Ilium Films Fitness",
+    "ok": true
+   },
+   {
+    "id": "NAsObfFJXvE",
+    "title": "How To: Incline Treadmill Walk (12-3-30 Workout)",
+    "author": "Live Lean TV Daily Exercises",
+    "ok": true
+   },
+   {
+    "id": "scIOIOrhYus",
+    "title": "How to Use Your Arms While Walking on a Treadmill",
+    "author": "LIVESTRONG",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "treadmill-run": {
+  "query": "Treadmill Run proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "K6I24WgiiPw",
+    "title": "How To Have Proper Runner's Form | The Right Way | Well+Good",
+    "author": "Well+Good",
+    "ok": true
+   },
+   {
+    "id": "lkJfOw5JlC4",
+    "title": "Steal This SKATER TECHNIQUE To Run Faster WITHOUT PAIN",
+    "author": "Zaid Abed",
+    "ok": true
+   },
+   {
+    "id": "EZ7OkjYGhdY",
+    "title": "You're Using the Treadmill WRONG | Physical Therapist Teaches How To Maximize Your Workout Safely",
+    "author": "Rehab and Revive",
+    "ok": true
+   },
+   {
+    "id": "dKSN7nfjjAg",
+    "title": "How To Start TREADMILL RUNNING...treadmill settings, how fast to run, types of runs",
+    "author": "Abby Pollock",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "stationary-bike": {
+  "query": "Stationary Bike proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "fW-gDFOLaCk",
+    "title": "How To Properly Use The Upright Bike",
+    "author": "Live Lean TV Daily Exercises",
+    "ok": true
+   },
+   {
+    "id": "gWosN1CY4bg",
+    "title": "Zero Healthcare™ Fitness Tips At Home | How To Use A Spin Bike Correctly",
+    "author": "Zero Healthcare_Official",
+    "ok": true
+   },
+   {
+    "id": "NwwDBARCGgo",
+    "title": "How To Use The Stationary Bike",
+    "author": "PureGym",
+    "ok": true
+   },
+   {
+    "id": "aU7OGLF4JZA",
+    "title": "What Happens to Your Body When You Ride an Exercise Bike Every Day For 30 Minutes",
+    "author": "Big Muscles",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "rowing-machine": {
+  "query": "Rowing Machine proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "ZN0J6qKCIrI",
+    "title": "The Official 2026 Rowing Form Checklist (PERFECT STROKE!)",
+    "author": "Training Tall",
+    "ok": true
+   },
+   {
+    "id": "4zWu1yuJ0_g",
+    "title": "Correct Rowing Machine Technique, Improve Your Rowing  | Concept2",
+    "author": "concept2usa",
+    "ok": true
+   },
+   {
+    "id": "6_eLpWiNijE",
+    "title": "How To Use The Rowing Machine",
+    "author": "PureGym",
+    "ok": true
+   },
+   {
+    "id": "uhTFF1y9c80",
+    "title": "Stamina Full Motion Rower: Getting Started Workout Preview",
+    "author": "staminafitness",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "jump-rope": {
+  "query": "Jump Rope proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "vEJ7XbbAMAg",
+    "title": "JUMP ROPE LIKE A PRO IN 2 MINUTES l LEARN HOW TO SKIP",
+    "author": "Dayan Kole",
+    "ok": true
+   },
+   {
+    "id": "ezqHULlVEMo",
+    "title": "How Jumping Rope Changes the Human Body.",
+    "author": "Strength Side",
+    "ok": true
+   },
+   {
+    "id": "u3zgHI8QnqE",
+    "title": "How To Jump Rope | The Right Way | Well+Good",
+    "author": "Well+Good",
+    "ok": true
+   },
+   {
+    "id": "IFgQfVQT_68",
+    "title": "How To Jump Rope Beginner Basics: STARTING YOUR ROPE",
+    "author": "Kyle Easter",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "stair-climb": {
+  "query": "Stair Climbing proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "g503tzMcG74",
+    "title": "The ONLY 3 Exercises You Need to Climb Stairs Easily (Ages 60+)",
+    "author": "Shrey Vazir - Physiotherapist",
+    "ok": true
+   },
+   {
+    "id": "gzj4980UvzY",
+    "title": "Climb Stairs the RIGHT WAY | How to Walk Up Stairs | Physical Therapy",
+    "author": "Rehab and Revive",
+    "ok": true
+   },
+   {
+    "id": "wfhXnLILqdk",
+    "title": "Step Up Exercise | Osteoarthritis Physiotherapy",
+    "author": "Cornerstone Physiotherapy",
+    "ok": true
+   },
+   {
+    "id": "1hiWQ7pehjQ",
+    "title": "Wellness Wednesday: Build your stair climbing power with step-ups",
+    "author": "Mayo Clinic",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "elliptical": {
+  "query": "Elliptical Trainer proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "EesEvYohy5o",
+    "title": "You're Using the Elliptical WRONG | Physical Therapist Explains",
+    "author": "Rehab and Revive",
+    "ok": true
+   },
+   {
+    "id": "YWfswVvOaiI",
+    "title": "Elliptical Instruction 101: Technique and Tips",
+    "author": "Sunny Health & Fitness",
+    "ok": true
+   },
+   {
+    "id": "RakIFxUmSpA",
+    "title": "How To Properly Use The Elliptical Machine",
+    "author": "Live Lean TV Daily Exercises",
+    "ok": true
+   },
+   {
+    "id": "azOb4of0GTw",
+    "title": "Fat burning with the Proform CardioHiit Trainer - Cam Byrnes",
+    "author": "Rebel Sport",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "swim-laps": {
+  "query": "Freestyle Swimming proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "5HLW2AI1Ink",
+    "title": "Freestyle Swimming Technique | Stroke",
+    "author": "Speedo",
+    "ok": true
+   },
+   {
+    "id": "6_vXycbD2TM",
+    "title": "Learn To Swim Freestyle | A Simple Step-By-Step Guide",
+    "author": "Global Triathlon Network",
+    "ok": true
+   },
+   {
+    "id": "5MiRCS9NCEI",
+    "title": "How To Achieve The Perfect Freestyle Stroke | Swimming Technique",
+    "author": "Global Triathlon Network",
+    "ok": true
+   },
+   {
+    "id": "25jcCqiWBtY",
+    "title": "Correct Breathing Technique For Swimming Freestyle",
+    "author": "Global Triathlon Network",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "shadow-box": {
+  "query": "Shadow Boxing proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "J4j3AOVWuHE",
+    "title": "Quick Shadow Boxing Tutorial by Olympian",
+    "author": "Tony Jeffries",
+    "ok": true
+   },
+   {
+    "id": "WRBdhcoqa_w",
+    "title": "4 Ways How to do Shadow Boxing like a Champion (Step by Step)",
+    "author": "Tony Jeffries",
+    "ok": true
+   },
+   {
+    "id": "jJyKsm_ju8g",
+    "title": "Shadow Boxing - Proper Form & Technique [4K]",
+    "author": "Steev",
+    "ok": true
+   },
+   {
+    "id": "yHvM6iL4Kwk",
+    "title": "Shadow Boxing Basics: Cardio, Stance & Technique Explained",
+    "author": "Health·WHYS",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "battle-rope": {
+  "query": "Battle Ropes proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "pQb2xIGioyQ",
+    "title": "Battle Ropes for Beginners (Use Battling Ropes like a Pro!)",
+    "author": "Criticalbench",
+    "ok": true
+   },
+   {
+    "id": "FInbOExDeU0",
+    "title": "How to Use Battle Ropes The RIGHT Way (Maximize Your Training) | Overrated | Men's Health Muscle",
+    "author": "Men’s Health Muscle",
+    "ok": true
+   },
+   {
+    "id": "R7qd3Moor-s",
+    "title": "20 Battle rope exercises for Bootcamp and personal Trainers",
+    "author": "Bootcamp Co.",
+    "ok": true
+   },
+   {
+    "id": "zw0OMi00X5g",
+    "title": "How to perform BATTLE ROPES - HOIST Fitness MotionCage Exercise",
+    "author": "HOIST Fitness",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "football-drill": {
+  "query": "Football Drills proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "g9V6Rf6xPNg",
+    "title": "RB Drills w/ Christian McCaffrey to Improve Quickness and Footwork!",
+    "author": "Play Football",
+    "ok": true
+   },
+   {
+    "id": "d01bxcf-VhQ",
+    "title": "5 Exercises For Fast Feet | Improve Your Speed, Agility, and Quickness | Soccer/Football Training",
+    "author": "Prolific Soccer",
+    "ok": true
+   },
+   {
+    "id": "OUjgfVORsfA",
+    "title": "How to train football alone (and still improve FAST)",
+    "author": "Unisport",
+    "ok": true
+   },
+   {
+    "id": "i3svprCXuvQ",
+    "title": "How To Hit Harder For Football | Best Exercises",
+    "author": "Peak Strength",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "basketball-drill": {
+  "query": "Basketball Drills proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "oADaM2L1YLc",
+    "title": "This 5 Minute DRIBBLING WORKOUT Changes Your Game FOREVER 🤯",
+    "author": "ILoveBasketballTV",
+    "ok": true
+   },
+   {
+    "id": "F6QmI4UYN3o",
+    "title": "The Ultimate Guide to Training By Yourself (Get RESULTS!)",
+    "author": "By Any Means Basketball",
+    "ok": true
+   },
+   {
+    "id": "ktoebYTz1-k",
+    "title": "Handy's Handles - 4 Foundational Drills to Improve Your Game",
+    "author": "Los Angeles Lakers",
+    "ok": true
+   },
+   {
+    "id": "dmXPryj71Eg",
+    "title": "Basketball Passing Drill - 4 Spot Passing",
+    "author": "Coach Ashworth",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "tennis-drill": {
+  "query": "Tennis Drills proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "mXy0jJl8Pnc",
+    "title": "How To Hit Forehand with Venus Williams",
+    "author": "Venus Williams",
+    "ok": true
+   },
+   {
+    "id": "YqgcykDGB2A",
+    "title": "Beginner Tennis Lesson | Forehand, Backhand & Serve",
+    "author": "Intuitive Tennis",
+    "ok": true
+   },
+   {
+    "id": "wfhXnLILqdk",
+    "title": "Step Up Exercise | Osteoarthritis Physiotherapy",
+    "author": "Cornerstone Physiotherapy",
+    "ok": true
+   },
+   {
+    "id": "5arVdubK9Pg",
+    "title": "Perfect Forehand in 3 Easy Steps - Tennis Forehand Technique Lesson",
+    "author": "Top Tennis Training - Pro Tennis Lessons",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "swim-technique": {
+  "query": "Swim Technique Drill proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "eO8W1pWRJ1E",
+    "title": "The Only Swim Drills Triathletes Actually Need",
+    "author": "Global Triathlon Network",
+    "ok": true
+   },
+   {
+    "id": "qpczzwoXbyQ",
+    "title": "How to swim a Catch Up Drill | FORM",
+    "author": "FORM",
+    "ok": true
+   },
+   {
+    "id": "oM4sHl1hTEE",
+    "title": "How To Plan A Swim Workout | Structure Your Next Swimming Session",
+    "author": "Global Triathlon Network",
+    "ok": true
+   },
+   {
+    "id": "5HLW2AI1Ink",
+    "title": "Freestyle Swimming Technique | Stroke",
+    "author": "Speedo",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "cycling-outdoor": {
+  "query": "Outdoor Cycling proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "71NFCzhdNWk",
+    "title": "The Last Video On Pedalling Technique You'll Ever Need To Watch",
+    "author": "Global Cycling Network",
+    "ok": true
+   },
+   {
+    "id": "aU7OGLF4JZA",
+    "title": "What Happens to Your Body When You Ride an Exercise Bike Every Day For 30 Minutes",
+    "author": "Big Muscles",
+    "ok": true
+   },
+   {
+    "id": "ymuQtR_-Loc",
+    "title": "6 Beginner Strength Training Exercises For Cyclists",
+    "author": "Global Cycling Network",
+    "ok": true
+   },
+   {
+    "id": "DBUJg6hngs0",
+    "title": "Improve Your Cycling Endurance Without Riding More",
+    "author": "Global Cycling Network",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "boxing-bag": {
+  "query": "Heavy Bag Boxing proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "7EHSN5T-ZQE",
+    "title": "How to Punch the Heavy Bag for Beginners | Part 1",
+    "author": "Tony Jeffries",
+    "ok": true
+   },
+   {
+    "id": "3ZgqPQ_xZDA",
+    "title": "How to Hit the Heavy Bag Like a PRO in Boxing",
+    "author": "Tony Jeffries",
+    "ok": true
+   },
+   {
+    "id": "gL5LfzzwMkc",
+    "title": "You’re doing it WRONG! How to hit the bag for boxing",
+    "author": "Tony Jeffries",
+    "ok": true
+   },
+   {
+    "id": "N_RKWFsl14g",
+    "title": "How to Hit the Heavy Bag Properly (So It will not Swing)",
+    "author": "Tony Jeffries",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "kettlebell-sport": {
+  "query": "Kettlebell Sport Drill proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "ExGNbd3NmNI",
+    "title": "How to Kettlebell Sport Pendulum Swing — An extremely detailed step-by-step breakdown",
+    "author": "International Kettlebell University",
+    "ok": true
+   },
+   {
+    "id": "zFMzWvgvpWs",
+    "title": "Kettlebell sport: snatch technique demonstration by Denis Vasiliev",
+    "author": "kettlebellsport",
+    "ok": true
+   },
+   {
+    "id": "DqkYuWR4zRI",
+    "title": "HOW TO DO A KETTLEBELL SWING WITHOUT HURTING YOUR BACK!",
+    "author": "Dr. Dan's Plan",
+    "ok": true
+   },
+   {
+    "id": "jgKFttG0Z7I",
+    "title": "Primal Foundation | Kettlebell \"Turkish\" Get Up Instructional Breakdown",
+    "author": "Eric Leija",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "hamstring-stretch": {
+  "query": "Hamstring Stretch proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "T_l0AyZywjU",
+    "title": "How to do a hamstring stretch | Bupa Health",
+    "author": "Bupa Health",
+    "ok": true
+   },
+   {
+    "id": "RCtMzDjL_Bo",
+    "title": "The REAL WAY to UNLOCK YOUR HAMSTRINGS (Follow Along Stretch)",
+    "author": "Strength Side",
+    "ok": true
+   },
+   {
+    "id": "dgerF9P-m7M",
+    "title": "PNF Hamstring Stretch",
+    "author": "[P]rehab",
+    "ok": true
+   },
+   {
+    "id": "AheZYzk21_w",
+    "title": "Give me just 7 minutes, and I’ll FIX Your Tight Hamstrings…",
+    "author": "Oscar Moves",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "hip-flexor-stretch": {
+  "query": "Hip Flexor Stretch proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "DXuStgWuJV8",
+    "title": "How to do a hip flexor stretch | Bupa Health",
+    "author": "Bupa Health",
+    "ok": true
+   },
+   {
+    "id": "VYvMMw8z3rE",
+    "title": "How to do a 90/90 Hip Stretch properly - CORRECT FORM IS ESSENTIAL",
+    "author": "Jack Hanrahan Fitness ",
+    "ok": true
+   },
+   {
+    "id": "bnVfloe6yTo",
+    "title": "Half Kneeling Hip Flexor Stretch",
+    "author": "Pursuit Fitness",
+    "ok": true
+   },
+   {
+    "id": "gqoPYLUgP48",
+    "title": "Bulletproof Step-by-step Guide to the Half Kneeling Hip Flexor Stretch\" [stretching advice]",
+    "author": "[P]rehab",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "shoulder-mobility": {
+  "query": "Shoulder Mobility Drill proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "_GoXq9H0hqg",
+    "title": "8 Exercises to Improve Shoulder Mobility",
+    "author": "Rehab Science",
+    "ok": true
+   },
+   {
+    "id": "ghXn2-ZYfU4",
+    "title": "Increase Shoulder Mobility with Shoulder CARs",
+    "author": "Washington Park Chiropractic",
+    "ok": true
+   },
+   {
+    "id": "Pg4X26PbdS4",
+    "title": "Mechanics Of Shoulder Mobility & Flexibility",
+    "author": "matthewismith",
+    "ok": true
+   },
+   {
+    "id": "b7yQwf-K7z0",
+    "title": "How to Improve Your Shoulder Range of Motion (Stretches & Exercises)",
+    "author": "E3 Rehab",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "cat-cow": {
+  "query": "Cat-Cow Stretch proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "LIVJZZyZ2qM",
+    "title": "Cat - Cow Stretch",
+    "author": "Dr. Dawn",
+    "ok": true
+   },
+   {
+    "id": "1Y0YjXS9sKI",
+    "title": "How to Do a Cat Cow Stretch: A Guide from Physical Therapists",
+    "author": "Hinge Health",
+    "ok": true
+   },
+   {
+    "id": "vuyUwtHl694",
+    "title": "Cat Cow",
+    "author": "California Department of Public Health",
+    "ok": true
+   },
+   {
+    "id": "_70mEnB_bX0",
+    "title": "Loosen Your Back Muscles With The Cat Cow Stretch | Form Check | Men's Health Muscle",
+    "author": "Men’s Health Muscle",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "worlds-greatest": {
+  "query": "Foam Rolling (Quads) proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "7FoLY0EgdqI",
+    "title": "The RIGHT Way To Foam Roll Your Quads | Physical Therapist Teaches Foam Rolling Technique",
+    "author": "Rehab and Revive",
+    "ok": true
+   },
+   {
+    "id": "1XzS9y-vJD8",
+    "title": "How To Foam Roll Your Quads with TriggerPoint RUSH",
+    "author": "TriggerPoint",
+    "ok": true
+   },
+   {
+    "id": "8rJ-vMZwvv0",
+    "title": "Quadriceps Foam Rolling",
+    "author": "The FARM with Dr. Beau Beard",
+    "ok": true
+   },
+   {
+    "id": "asgAWqwC67c",
+    "title": "How To Foam Roll Your Quads",
+    "author": "Movement As Medicine",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "neck-mobility": {
+  "query": "Neck Mobility proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "9enAikPH_k8",
+    "title": "A 4 Minute Neck Drill That Will Change Your Life—Follow Along With Mark",
+    "author": "Mark Wildman",
+    "ok": true
+   },
+   {
+    "id": "B2cLIXP3By8",
+    "title": "Morning NECK MOBILITY DRILL That's Life Changing!  Dr. Mandell",
+    "author": "motivationaldoc",
+    "ok": true
+   },
+   {
+    "id": "Q12nIfVCpdU",
+    "title": "Neck Pain Relief Exercises in 5 min",
+    "author": "Jeffrey Peng MD",
+    "ok": true
+   },
+   {
+    "id": "0P0khjYKNlQ",
+    "title": "6 Exercises for NECK MOBILITY | Follow Along Video in Hindi | Saurabh Bothra Yoga",
+    "author": "Saurabh Bothra",
+    "ok": true
+   }
+  ],
+  "picked": null
+ },
+ "ankle-mobility": {
+  "query": "Ankle Mobility Drill proper form exercise demonstration",
+  "candidates": [
+   {
+    "id": "IikP_teeLkI",
+    "title": "Top 3 Ankle Mobility Exercises [Strong Ankles]",
+    "author": "Squat University",
+    "ok": true
+   },
+   {
+    "id": "UJ9ki8tjG1A",
+    "title": "5 Min. Ankle Mobility - Strong & Resilient Ankles | Follow Along | DAY14 #OER BASE",
+    "author": "mobility by julia reppel",
+    "ok": true
+   },
+   {
+    "id": "fpjIrC4ig4A",
+    "title": "Frictions (sports massage technique) for ankle sprain injuries",
+    "author": "www.sportsinjuryclinic.net",
+    "ok": true
+   },
+   {
+    "id": "KxfFzSOAT7g",
+    "title": "Ankle Pumps",
+    "author": "Michigan Medicine",
+    "ok": true
+   }
+  ],
+  "picked": null
+ }
+}
