@@ -1,27 +1,43 @@
-# تمرّن — Tammaren · نظام إدارة الجيم الذكي
+# Tammaren · تمرّن — Gym Management System
 
-نظام إدارة صالات رياضية متعدد الأدوار (عضو / مدرب / صاحب جيم / مدير نظام)، عربي RTL بالكامل.
+Arabic RTL gym management system with four roles (member, coach, gym owner, system admin): a React front end, an ASP.NET Core 8 Web API with EF Core and JWT roles, and a 27-table SQL Server schema with views and an ERD.
 
-## المحتويات
+![Tammaren · تمرّن — Gym Management System preview](docs/preview.png)
 
-| المجلد | الوصف |
-|---|---|
-| `frontend/` | واجهة React + esbuild (شاشات الأدوار الأربعة، مكتبة تمارين، مساعد معرفي، تقارير) |
-| `frontend/dist/` | نسخة مبنية جاهزة للفتح مباشرة من `index.html` أو للنشر على Vercel |
-| `backend/Tammaren.Api/` | ASP.NET Core 8 Web API + EF Core (SQL Server / SQLite للتطوير) + JWT وأدوار |
-| `database/` | `schema.sql` (27 جدول + فهارس + 5 Views)، `erd.mmd`، `ERD.svg` |
-| `docs/` | مواصفات الـAPI، مصفوفة الصلاحيات، التقارير |
-| `tests/` | اختبارات منطق الأعمال (`node --test`) |
+**Live:** https://tammaren.vercel.app
 
-## تشغيل الواجهة
+## What it does
 
-- بدون أي تثبيت: افتح `frontend/dist/index.html` في المتصفح.
-- من المصدر: `cd frontend && npm install && node build.mjs` ثم افتح `dist/index.html`.
+- Role dashboards for member, coach, gym owner and system admin
+- Exercise library, workout plans and progress
+- Knowledge assistant and reports
+- Business-logic tests with `node --test`
 
-## تشغيل الـAPI (Windows)
+## Layout
 
-راجع `docs/RUN-LOCAL-AR.md` — دليل عربي خطوة بخطوة (SQL Server + `dotnet run` + ربط الواجهة عبر `config.js`).
+| Folder | What is in it |
+| --- | --- |
+| `frontend/` | React UI (four role areas, exercise library, reports) and a prebuilt `dist/` |
+| `backend/Tammaren.Api/` | ASP.NET Core 8 Web API, EF Core, JWT auth |
+| `database/` | `schema.sql` (27 tables, indexes, 5 views), `erd.mmd`, `ERD.svg` |
+| `docs/` | API spec, permission matrix, reports |
+| `tests/` | Business-logic tests |
 
-## ملاحظة
+## Stack
 
-كل التوصيات الرياضية والغذائية داخل النظام عامة وآمنة، وتُذكّر المستخدم دائمًا بمراجعة الطبيب أو المختص، ولا تُعد بديلًا عن الاستشارة الطبية.
+`React` · `esbuild` · `ASP.NET Core 8` · `Entity Framework Core` · `SQL Server / SQLite` · `JWT`
+
+## Run locally
+
+```bash
+cd frontend && npm install && node build.mjs   # then open dist/index.html
+```
+
+## بالعربي
+
+- نظام إدارة صالات رياضية بأربع أدوار، واجهة React + API بـ ASP.NET Core 8 وEF Core، وقاعدة بيانات SQL Server بـ27 جدول.
+- اللينك الحي للواجهة بس؛ الـAPI بيشتغل محليًا.
+
+## Notes
+
+The live link is the front end only. The API runs locally; see `docs/RUN-LOCAL-AR.md`.
